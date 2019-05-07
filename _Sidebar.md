@@ -1,5 +1,5 @@
 ### Home
 * Quick Notes
-* Research
+* [Research](https://github.com/fonamental/Notebook/wiki/Research)
 * Initiatives
 * Grants
