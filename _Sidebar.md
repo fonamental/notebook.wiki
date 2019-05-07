@@ -1,5 +1,5 @@
-Home
- - Quick Notes
- - Research
- - Initiatives
- - Grants
+### Home
+* Quick Notes
+* Research
+* Initiatives
+* Grants
