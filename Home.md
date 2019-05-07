@@ -18,4 +18,4 @@ Organize everything in your life in one place.
 
 [Meeting Notes](https://github.com/fonamental/Notebook/wiki/Meeting-Notes)
 
-[Talk Notes] (https://github.com/fonamental/Notebook/wiki/Talk-Notes)
+[Talk Notes](https://github.com/fonamental/Notebook/wiki/Talk-Notes)
