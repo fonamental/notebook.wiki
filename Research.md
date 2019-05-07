@@ -1,0 +1,16 @@
+* Coral Microbiome,Research,
+* Copepods a disease vectors in coastal environments,Research
+* Fish Microbiome and Calcium Carbonate release,Research
+* Aplysia,Research
+* Predation and the rise of the Immune System
+* Malassezia Project,"Paper,Research"
+* Eukaryotic Reference Barcode Database,"Community,Research"
+* ISOP,Community
+* Developayella,"Paper,Research"
+* Lab Databases,"Lab,Research"
+* Miami Ecoscope,"Community,Enterpreneurship"
+* Biomonitoring and Personal Bioexploration,Enterpreneurship
+* Projects with Nikki
+* Coral Reef Research
+* Master of Professional Science
+* Coral Reef Vibrios,"Collaboration,Research"
