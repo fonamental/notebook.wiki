@@ -7,7 +7,5 @@
 * [Developayella],"Paper,Research"
 * [Lab Databases],"Lab,Research"
 * [Projects with Nikki](https://github.com/fonamental/Notebook/wiki/Projects-with-Nikki)
-* [Coral Reef Research]
-* [Master of Professional Science]
 * [Coral Reef Vibrios](https://github.com/fonamental/Notebook/wiki/Coral-Reef-Vibrios),"Collaboration,Research"
 * [Mediterranean Corals](https://github.com/fonamental/Notebook/wiki/Mediterranean-Corals)
