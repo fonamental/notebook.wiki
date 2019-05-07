@@ -3,7 +3,7 @@
 * [Fish Microbiome and Calcium Carbonate release](https://github.com/fonamental/Notebook/wiki/Fish-Microbiome-and-Calcium-Carbonate),Research
 * [Aplysia](https://github.com/fonamental/Notebook/wiki/Aplysia),Research
 * [Predation and the rise of the Immune System](https://github.com/fonamental/Notebook/wiki/Predation-and-the-rise-of-the-Immune-System)
-* [Malassezia Project],"Paper,Research"
+* [Malassezia](https://github.com/fonamental/Notebook/wiki/Malassezia),"Paper,Research"
 * [Eukaryotic Reference Barcode Database],"Community,Research"
 * [ISOP],Community
 * [Developayella],"Paper,Research"
