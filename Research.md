@@ -4,7 +4,7 @@
 * [Aplysia](https://github.com/fonamental/Notebook/wiki/Aplysia),Research
 * [Predation and the rise of the Immune System](https://github.com/fonamental/Notebook/wiki/Predation-and-the-rise-of-the-Immune-System)
 * [Malassezia](https://github.com/fonamental/Notebook/wiki/Malassezia),"Paper,Research"
-* [Developayella],"Paper,Research"
+* [Developayella](https://github.com/fonamental/Notebook/wiki/Developayella),"Paper,Research"
 * [Lab Databases],"Lab,Research"
 * [Projects with Nikki](https://github.com/fonamental/Notebook/wiki/Projects-with-Nikki)
 * [Coral Reef Vibrios](https://github.com/fonamental/Notebook/wiki/Coral-Reef-Vibrios),"Collaboration,Research"
