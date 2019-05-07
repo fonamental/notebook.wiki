@@ -10,7 +10,7 @@
 * [Lab Databases],"Lab,Research"
 * [Miami Ecoscope],"Community,Enterpreneurship"
 * [Biomonitoring and Personal Bioexploration],Enterpreneurship
-* [Projects with Nikki]
+* [Projects with Nikki](https://github.com/fonamental/Notebook/wiki/Projects-with-Nikki)
 * [Coral Reef Research]
 * [Master of Professional Science]
 * [Coral Reef Vibrios](https://github.com/fonamental/Notebook/wiki/Coral-Reef-Vibrios),"Collaboration,Research"
