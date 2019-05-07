@@ -8,8 +8,8 @@ Organize everything in your life in one place.
 
 ## Life
 
-[Research Notes](https://github.com/fonamental/Notebook/wiki/Research)
+[Research](https://github.com/fonamental/Notebook/wiki/Research)
 
-[Initiatives Notes](https://github.com/fonamental/Notebook/wiki/Initiatives)
+[Initiatives](https://github.com/fonamental/Notebook/wiki/Initiatives)
 
 [Grants](https://github.com/fonamental/Notebook/wiki/Grants)
