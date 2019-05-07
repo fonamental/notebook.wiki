@@ -1,4 +1,4 @@
-* [Media and communications meeting] (https://github.com/fonamental/Notebook/wiki/Media-and-Communications) (Apr 18, 2019) Outreach
+* [Media and communications meeting](https://github.com/fonamental/Notebook/wiki/Media-and-Communications) (Apr 18, 2019) Outreach
 * Coral Reef Research (Apr 24, 2019) Outreach
 * Nanopore (Apr 24, 2019)
 * DSO
