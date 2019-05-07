@@ -3,4 +3,4 @@
 * [Miami Ecoscope], "Community, Entrepreneurship"
 * [Biomonitoring and Personal Bioexploration], Entrepreneurship
 * [Coral Reef Research]
-* [Master of Professional Science]
+* [Master of Professional Science](https://github.com/fonamental/Notebook/wiki/Master-of-Professional-Science)
