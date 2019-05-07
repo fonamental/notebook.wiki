@@ -1,6 +1,6 @@
 * [Eukaryotic Reference Barcode Database](https://github.com/fonamental/Notebook/wiki/Eukaryotic-Reference-Barcode-Database),"Community, Research"
 * [ISOP](https://github.com/fonamental/Notebook/wiki/ISOP), Community
 * [Miami Ecoscope], "Community, Entrepreneurship"
-* [Biomonitoring and Personal Bioexploration], Entrepreneurship
+* [Biomonitoring and Personal Bioexploration](https://github.com/fonamental/Notebook/wiki/Biomonitoring-and-Personal-Bioexploration), Entrepreneurship
 * [Coral Reef Research]
 * [Master of Professional Science](https://github.com/fonamental/Notebook/wiki/Master-of-Professional-Science)
