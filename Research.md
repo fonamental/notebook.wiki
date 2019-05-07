@@ -1,7 +1,7 @@
 * [Coral Microbiome](https://github.com/fonamental/Notebook/wiki/Coral-Microbiome),Research,
 * Copepods a disease vectors in coastal environments,Research
 * Fish Microbiome and Calcium Carbonate release,Research
-* Aplysia,Research
+* [Aplysia](https://github.com/fonamental/Notebook/wiki/Aplysia),Research
 * Predation and the rise of the Immune System
 * Malassezia Project,"Paper,Research"
 * Eukaryotic Reference Barcode Database,"Community,Research"
