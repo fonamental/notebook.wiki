@@ -10,5 +10,5 @@
 * [Predation and the rise of the Immune System](https://github.com/fonamental/Notebook/wiki/Predation-and-the-rise-of-the-Immune-System)
 ## Protists
 * [Malassezia](https://github.com/fonamental/Notebook/wiki/Malassezia),"Paper,Research"
-* [Developayella](https://github.com/fonamental/Notebook/wiki/Developayella),"Paper,Research"
+* [Developayella](https://github.com/delCampoLab/Notebook/wiki/Developayella),"Paper,Research"
 * [Projects with Nikki](https://github.com/fonamental/Notebook/wiki/Projects-with-Nikki)
