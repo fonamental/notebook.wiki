@@ -1,9 +1,8 @@
 # Biomonitoring and Personal Bioexploration
 
-Last Edited: Mar 18, 2019 6:33 PM
-Tags: Enterpreneurship
+The idea would be to offer two kinds of products: 1) Personal bioexploration kits to explore different environments from your gut to your pool, your food or your backyard 2) Institutional biomonitoring, like diatom index, tracking toxic species like Karenia, tracking invasive species, tacking pathogens, or blind exploratory biomonitoring. This second option can be also offered at a personal or SME level.
 
-The idea would be to offer two kind of products: 1) Personal bioexploration kits to explore different environments from your gut to your pool, your food or your backyard 2) Institutional biomonitoring, like diatom index, tracking toxic species like Karenia, tracking invasive species, tacking pathogens, or blind exploratory biomonitoring. This second option can be also offered at the personal or SME level.
+## Possible stakeholders
 
 Crear un index, novelty index ((Suma de CEM de n)/n)/((Suma de CCM de n)/n).
 
