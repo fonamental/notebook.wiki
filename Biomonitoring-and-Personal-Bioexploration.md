@@ -18,55 +18,46 @@ The final aim though is to accumulate data that will allow us to inform about th
 
 ## Florida Department of Environmental Protection
 
-
-
 ### Division of Environmental Assement and Restoration https://floridadep.gov/dear
 
-[Florida DEP Laboratory](https://floridadep.gov/DEAR/Florida-DEP-Laboratory)
-
-[Bioassessment of Florida's Aquatic Ecosystems] (https://floridadep.gov/dear/bioassessment/content/what-bioassessment)
-
-[BioAssement methods] (https://floridadep.gov/dear/bioassessment/content/bioassessment-methods)
-
-[Bioassessment Links] (https://floridadep.gov/dear/bioassessment/content/bioassessment-links)
-
-[Analytical Method Source] (https://floridadep.gov/dear/quality-assurance/content/analytical-method-source)
-
-[Quality Assurance] (https://floridadep.gov/dear/quality-assurance) 
-
-[Algal Bloom Monitoring and Response Content](https://floridadep.gov/program-content/DEAR/Algal-Bloom)
-
-[watershed-monitoring-section](https://floridadep.gov/dear/watershed-monitoring-section)
-
-[water-quality-assessment](https://floridadep.gov/dear/water-quality-assessment)
-
-[Bioassessment Program Content](https://floridadep.gov/program-content/DEAR/Bioassessment)
+* [Florida DEP Laboratory](https://floridadep.gov/DEAR/Florida-DEP-Laboratory)
+* [Bioassessment of Florida's Aquatic Ecosystems](https://floridadep.gov/dear/bioassessment/content/what-bioassessment)
+* [BioAssement methods](https://floridadep.gov/dear/bioassessment/content/bioassessment-methods)
+* [Bioassessment Links](https://floridadep.gov/dear/bioassessment/content/bioassessment-links)
+* [Analytical Method Source](https://floridadep.gov/dear/quality-assurance/content/analytical-method-source)
+* [Quality Assurance](https://floridadep.gov/dear/quality-assurance) 
+* [Algal Bloom Monitoring and Response Content](https://floridadep.gov/program-content/DEAR/Algal-Bloom)
+* [Watershed monitoring section](https://floridadep.gov/dear/watershed-monitoring-section)
+* [Water quality assessment](https://floridadep.gov/dear/water-quality-assessment)
+* [Bioassessment Program Content](https://floridadep.gov/program-content/DEAR/Bioassessment)
 
 ### [Division of Water Resource Management](https://floridadep.gov/Water)
 
-[mining-and-mitigation-technical-support](https://floridadep.gov/water/engineering-hydrology-geology/content/mining-and-mitigation-technical-support)
+* [Mining and mitigation technical-support](https://floridadep.gov/water/engineering-hydrology-geology/content/mining-and-mitigation-technical-support)
+* [Coastal engineering and geology group](https://floridadep.gov/water/engineering-hydrology-geology/content/coastal-engineering-and-geology-group)
+* [Florida dam safety program](https://floridadep.gov/water/engineering-hydrology-geology/content/florida-dam-safety-program)
+* [Stormwater support](https://floridadep.gov/water/engineering-hydrology-geology/content/stormwater-support)
+* [Beaches](https://floridadep.gov/water/beaches)
 
-[coastal-engineering-and-geology-group](https://floridadep.gov/water/engineering-hydrology-geology/content/coastal-engineering-and-geology-group)
+### [Division of Waste Management](https://floridadep.gov/waste)
 
-[florida-dam-safety-program](https://floridadep.gov/water/engineering-hydrology-geology/content/florida-dam-safety-program)
+* [Site Investigation Section](https://floridadep.gov/waste/waste-cleanup/content/site-investigation-section)
+* [Petroleum Restoration Program](https://floridadep.gov/waste/petroleum-restoration)
+* [Borwonfield Programm](https://floridadep.gov/waste/waste-cleanup/content/brownfields-program)
 
-[stormwater-support](https://floridadep.gov/water/engineering-hydrology-geology/content/stormwater-support)
+## Florida Department of Health
 
-[beaches](https://floridadep.gov/water/beaches)
-
-[Division of Waste Management](https://floridadep.gov/waste)
-
-[Site Investigation Section](https://floridadep.gov/waste/waste-cleanup/content/site-investigation-section)
-
-[Petroleum Restoration Program](https://floridadep.gov/waste/petroleum-restoration)
-
-[Borwonfield Programm](https://floridadep.gov/waste/waste-cleanup/content/brownfields-program)
+[Florida HEalth Environmental Laboratories](http://www.floridahealth.gov/licensing-and-regulation/environmental-laboratories/index.html)
 
 ## EPA
 
-[Biological Assessment - Technical Assistance Documents for States, Tribes and Territories] (https://www.epa.gov/wqc/biological-assessment-technical-assistance-documents-states-tribes-and-territories)
+* [Biological Assessment - Technical Assistance Documents for States, Tribes and Territories](https://www.epa.gov/wqc/biological-assessment-technical-assistance-documents-states-tribes-and-territories)
+* [Contracting with EPA](https://www.epa.gov/contracts)
+* [Indoor Air Quality](https://www.epa.gov/indoor-air-quality-iaq)
 
-[Contracting with EPA](https://www.epa.gov/contracts)
+## CDC
+
+* [CDC](https://www.cdc.gov/infectioncontrol/guidelines/environmental/background/sampling.html)
 
 ### EROSION AND SEDIMENT CONTROL (DESIGNER AND REVIEWER MANUAL)Link to document
 
@@ -78,52 +69,28 @@ Treated water should be tested for acute (lethal) toxicity. Bioassays should be 
 
 ## Companies
 
-[Tierra Data](https://www.tierradata.com/construction-biomonitoring.html)
+### Construction biomonitoring
+* [Tierra Data](https://www.tierradata.com/construction-biomonitoring.html)
+* [Goldashich environmental](http://goldasichenvironmental.com/s-environmental-consulting.html) http://goldasichenvironmental.com/s-additional-services.html
+* [WRA](https://wra-ca.com/services/biology-consulting/biological-construction-monitoring/)
 
-[Goldashich environmental](http://goldasichenvironmental.com/s-environmental-consulting.html) http://goldasichenvironmental.com/s-additional-services.html
+### Microbioloy testing
+* [Eurofins](https://www.eurofins.com/)/ [Testamerica](https://www.testamericainc.com/) / [EMLab P&K](https://www.emlab.com/)
+* [accugenlabs](http://www.accugenlabs.com/)
+* [Deibel Laboratories](https://www.deibellabs.com/)
+* [Florida Spectrum](http://www.flenviro.com/fsestemp7.html)
+* [EMLS](https://www.emsl.com/Default.aspx)
+* [Alliance Analytical Lab](http://aatestlabs.com/florida-product-testing-lab.php)
+* [Kappa Labs](http://www.kappalabs.com/)
+* [LA Testing](https://www.latesting.com/)
+* [Lucidean](https://www.lucideon.com/testing-characterization/microbiology-testing)
+* [Ground Water Science](https://groundwaterscience.com/resources/tech-article-library/96-primer-on-microbial-problems-in-water-wells.html)
+* [ASHE](http://www.ashe.org/compliance/ec_02_05_01/01/microbiological.shtml)
 
-[WRA](https://wra-ca.com/services/biology-consulting/biological-construction-monitoring/)
-
-[Eurofins](https://www.eurofins.com/)
-
-[Testamerica](https://www.testamericainc.com/)
-
-[EMLab P&K](https://www.emlab.com/)
-
-[accugenlabs](http://www.accugenlabs.com/)
-
-[Deibel Laboratories](https://www.deibellabs.com/)
-
-[Florida Spectrum](http://www.flenviro.com/fsestemp7.html)
-
-[EMLS](https://www.emsl.com/Default.aspx)
-
-[Alliance Analytical Lab](http://aatestlabs.com/florida-product-testing-lab.php)
-
-[Kappa Labs](http://www.kappalabs.com/)
-
-[LA Testing](https://www.latesting.com/)
-
-[Lucidean](https://www.lucideon.com/testing-characterization/microbiology-testing)
-
-[Ground Water Science](https://groundwaterscience.com/resources/tech-article-library/96-primer-on-microbial-problems-in-water-wells.html)
-
-[ASHE](http://www.ashe.org/compliance/ec_02_05_01/01/microbiological.shtml)
-
-[CDC](https://www.cdc.gov/infectioncontrol/guidelines/environmental/background/sampling.html)
-
-[EPA](https://www.epa.gov/indoor-air-quality-iaq)
-
-[Florida HEalth Environmental Laboratories](http://www.floridahealth.gov/licensing-and-regulation/environmental-laboratories/index.html)
-
-[uBiome - Home page - A warm welcome to you](https://ubiome.com/)
-
-[DNA Genetic Testing & Analysis - 23andMe](https://www.23andme.com)
-
-[ID-GENE ecodiagnostics - Explore the genetic memory of water](http://id-gene.com/)
-
-[National Biomonitoring Program | CDC](https://www.cdc.gov/biomonitoring/index.html)
-
-[Helix - Follow Your DNA](https://www.helix.com/)
-
-[Ancestry® | Genealogy, Family Trees & Family History Records](https://www.ancestry.com/)
+### Personal bioexploration
+* [uBiome - Home page - A warm welcome to you](https://ubiome.com/)
+* [DNA Genetic Testing & Analysis - 23andMe](https://www.23andme.com)
+* [ID-GENE ecodiagnostics - Explore the genetic memory of water](http://id-gene.com/)
+* [National Biomonitoring Program | CDC](https://www.cdc.gov/biomonitoring/index.html)
+* [Helix - Follow Your DNA](https://www.helix.com/)
+* [Ancestry® | Genealogy, Family Trees & Family History Records](https://www.ancestry.com/)
