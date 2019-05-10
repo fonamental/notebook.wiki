@@ -29,6 +29,8 @@ Recopilar informació de la mida dels diferents genomes disponibles per a eukari
 
 ## Florida Department of Environmental Protection
 
+### Division of Environmental Assement and Restoration https://floridadep.gov/dear
+
 Bioassessment of Florida's Aquatic Ecosystems https://floridadep.gov/dear/bioassessment/content/what-bioassessment
 
 BioAssement methods https://floridadep.gov/dear/bioassessment/content/bioassessment-methods
@@ -38,6 +40,20 @@ Bioassessment Links https://floridadep.gov/dear/bioassessment/content/bioassessm
 Analytical Method Source https://floridadep.gov/dear/quality-assurance/content/analytical-method-source
 
 Quality Assurance https://floridadep.gov/DEAR/Quality-Assurance
+
+Algal Bloom Monitoring and Response Content(https://floridadep.gov/program-content/DEAR/Algal-Bloom)
+
+[Division of Water Resource Management](https://floridadep.gov/Water)
+
+https://floridadep.gov/water/engineering-hydrology-geology/content/mining-and-mitigation-technical-support
+
+https://floridadep.gov/water/engineering-hydrology-geology/content/coastal-engineering-and-geology-group
+
+https://floridadep.gov/water/engineering-hydrology-geology/content/florida-dam-safety-program
+
+https://floridadep.gov/water/engineering-hydrology-geology/content/stormwater-support
+
+https://floridadep.gov/water/beaches
 
 ## EPA
 
