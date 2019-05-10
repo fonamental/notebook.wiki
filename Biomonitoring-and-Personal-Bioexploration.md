@@ -99,40 +99,40 @@ If your water supply is provided by private well, you should have your water tes
 
 ## Companies
 
-Tierra Data https://www.tierradata.com/construction-biomonitoring.html
+[Tierra Data] https://www.tierradata.com/construction-biomonitoring.html
 
-Goldashich environmental http://goldasichenvironmental.com/s-environmental-consulting.html http://goldasichenvironmental.com/s-additional-services.html
+[Goldashich environmental] http://goldasichenvironmental.com/s-environmental-consulting.html http://goldasichenvironmental.com/s-additional-services.html
 
-WRA https://wra-ca.com/services/biology-consulting/biological-construction-monitoring/
+[WRA] https://wra-ca.com/services/biology-consulting/biological-construction-monitoring/
 
-Eurofins (https://www.eurofins.com/)
+[Eurofins] (https://www.eurofins.com/)
 
-Testamerica(https://www.testamericainc.com/)
+[Testamerica](https://www.testamericainc.com/)
 
-EMLab P&K https://www.emlab.com/
+[EMLab P&K] https://www.emlab.com/
 
-accugenlabs http://www.accugenlabs.com/
+[accugenlabs] http://www.accugenlabs.com/
 
-Deibel Laboratories (https://www.deibellabs.com/)
+[Deibel Laboratories](https://www.deibellabs.com/)
 
-Florida Spectrum http://www.flenviro.com/fsestemp7.html
+[Florida Spectrum] http://www.flenviro.com/fsestemp7.html
 
-EMLS(https://www.emsl.com/Default.aspx)
+[EMLS](https://www.emsl.com/Default.aspx)
 
-Alliance Analytical Lab(http://aatestlabs.com/florida-product-testing-lab.php)
+[Alliance Analytical Lab](http://aatestlabs.com/florida-product-testing-lab.php)
 
-Kappa Labs (http://www.kappalabs.com/)
+[Kappa Labs] (http://www.kappalabs.com/)
 
-LA Testing(https://www.latesting.com/)
+[LA Testing](https://www.latesting.com/)
 
-Lucidean(https://www.lucideon.com/testing-characterization/microbiology-testing)
+[Lucidean](https://www.lucideon.com/testing-characterization/microbiology-testing)
 
-Ground Water Science(https://groundwaterscience.com/resources/tech-article-library/96-primer-on-microbial-problems-in-water-wells.html)
+[Ground Water Science](https://groundwaterscience.com/resources/tech-article-library/96-primer-on-microbial-problems-in-water-wells.html)
 
-ASHE (http://www.ashe.org/compliance/ec_02_05_01/01/microbiological.shtml)
+[ASHE](http://www.ashe.org/compliance/ec_02_05_01/01/microbiological.shtml)
 
-CDC https://www.cdc.gov/infectioncontrol/guidelines/environmental/background/sampling.html
+[CDC]https://www.cdc.gov/infectioncontrol/guidelines/environmental/background/sampling.html
 
-EPA https://www.epa.gov/indoor-air-quality-iaq
+[EPA]https://www.epa.gov/indoor-air-quality-iaq
 
-Florida HEalth Environmental Laboratories (http://www.floridahealth.gov/licensing-and-regulation/environmental-laboratories/index.html)
+[Florida HEalth Environmental Laboratories](http://www.floridahealth.gov/licensing-and-regulation/environmental-laboratories/index.html)
