@@ -96,6 +96,8 @@ be performed on the first five batches and on every tenth batch thereafter or as
 otherwise approved by the State. Failure to meet the performance standard should be
 immediately reported to the State.
 
+If your water supply is provided by private well, you should have your water tested for bacteria annually. If you are experiencing gastrointestinal illness, a microbiological analysis of your drinking water is recommended. http://alachua.floridahealth.gov/programs-and-services/environmental-health/drinking-water/microbiology-water-lab.html
+
 ## Companies
 
 Tierra Data https://www.tierradata.com/construction-biomonitoring.html
@@ -112,4 +114,26 @@ EMLab P&K https://www.emlab.com/
 
 accugenlabs http://www.accugenlabs.com/
 
-Deibel Laboratories
+Deibel Laboratories (https://www.deibellabs.com/)
+
+Florida Spectrum http://www.flenviro.com/fsestemp7.html
+
+EMLS(https://www.emsl.com/Default.aspx)
+
+Alliance Analytical Lab(http://aatestlabs.com/florida-product-testing-lab.php)
+
+Kappa Labs (http://www.kappalabs.com/)
+
+LA Testing(https://www.latesting.com/)
+
+Lucidean(https://www.lucideon.com/testing-characterization/microbiology-testing)
+
+Ground Water Science(https://groundwaterscience.com/resources/tech-article-library/96-primer-on-microbial-problems-in-water-wells.html)
+
+ASHE (http://www.ashe.org/compliance/ec_02_05_01/01/microbiological.shtml)
+
+CDC https://www.cdc.gov/infectioncontrol/guidelines/environmental/background/sampling.html
+
+EPA https://www.epa.gov/indoor-air-quality-iaq
+
+Florida HEalth Environmental Laboratories (http://www.floridahealth.gov/licensing-and-regulation/environmental-laboratories/index.html)
