@@ -1,101 +1,86 @@
-# Biomonitoring and Personal Bioexploration
+The idea would be to offer two kinds of products:
 
-The idea would be to offer two kinds of products: 1) Personal bioexploration kits to explore different environments from your gut to your pool, your food or your backyard 2) Institutional biomonitoring, like diatom index, tracking toxic species like Karenia, tracking invasive species, tacking pathogens, or blind exploratory biomonitoring. This second option can be also offered at a personal or SME level.
+1. Personal bioexploration kits to explore different environments from your gut to your pool, your food or your backyard
+2. Institutional biomonitoring, like diatom index, tracking toxic species like Karenia, tracking invasive species, tacking pathogens, or blind exploratory biomonitoring. This second option can be also offered at a personal or SME level.
+
+The final aim though is to accumulate data that will allow us to inform about the correlation of certain organisms with certain conditions providing useful information for companies and governments.
 
 ## Possible stakeholders
 
-Crear un index, novelty index ((Suma de CEM de n)/n)/((Suma de CCM de n)/n).
+* Federal Government
+* Estate Governments
+* Local Governments. In Florida, maybe elsewhere too, the estate funds local governments to carry on biomonitoring and environmental impact studies.
+* Hospitals
+* Developers
+* Manufacturers
+* Individuals. If your water supply is provided by a private well, you should have your water tested for bacteria annually. If you are experiencing gastrointestinal illness, microbiological analysis of your drinking water is recommended. http://alachua.floridahealth.gov/programs-and-services/environmental-health/drinking-water/microbiology-water-lab.html
 
-Use barcodes to track Karenia brevis
-
-ImproveAntiplant - antimeta primers (David Bass).
-
-Use the coamplification method to amplify 18+16. EpicPCR
-
-Recopilar informació de la mida dels diferents genomes disponibles per a eukariòtes unicel·lulars i intentar relacionar mida copy number amb criteri.
-
-[uBiome - Home page - A warm welcome to you](https://ubiome.com/)
-
-[DNA Genetic Testing & Analysis - 23andMe](https://www.23andme.com)
-
-[ID-GENE ecodiagnostics - Explore the genetic memory of water](http://id-gene.com/)
-
-[National Biomonitoring Program | CDC](https://www.cdc.gov/biomonitoring/index.html)
-
-[Helix - Follow Your DNA](https://www.helix.com/)
-
-[Ancestry® | Genealogy, Family Trees & Family History Records](https://www.ancestry.com/)
 
 ## Florida Department of Environmental Protection
 
-The state government funds local governments to carry on biomonitoring and environmental impact studies.
 
-[Florida DEP Laboratory]https://floridadep.gov/DEAR/Florida-DEP-Laboratory
 
 ### Division of Environmental Assement and Restoration https://floridadep.gov/dear
 
-Bioassessment of Florida's Aquatic Ecosystems https://floridadep.gov/dear/bioassessment/content/what-bioassessment
+[Florida DEP Laboratory]https://floridadep.gov/DEAR/Florida-DEP-Laboratory
 
-BioAssement methods https://floridadep.gov/dear/bioassessment/content/bioassessment-methods
+[Bioassessment of Florida's Aquatic Ecosystems https://floridadep.gov/dear/bioassessment/content/what-bioassessment
 
-Bioassessment Links https://floridadep.gov/dear/bioassessment/content/bioassessment-links
+[BioAssement methods https://floridadep.gov/dear/bioassessment/content/bioassessment-methods
 
-Analytical Method Source https://floridadep.gov/dear/quality-assurance/content/analytical-method-source
+[Bioassessment Links https://floridadep.gov/dear/bioassessment/content/bioassessment-links
 
-Quality Assurance https://floridadep.gov/dear/quality-assurance 
+[Analytical Method Source https://floridadep.gov/dear/quality-assurance/content/analytical-method-source
 
-Algal Bloom Monitoring and Response Content(https://floridadep.gov/program-content/DEAR/Algal-Bloom)
+[Quality Assurance https://floridadep.gov/dear/quality-assurance 
 
-https://floridadep.gov/dear/watershed-monitoring-section
+[Algal Bloom Monitoring and Response Content(https://floridadep.gov/program-content/DEAR/Algal-Bloom)
 
-https://floridadep.gov/dear/water-quality-assessment
+[watershed-monitoring-section]https://floridadep.gov/dear/watershed-monitoring-section
+
+[water-quality-assessment]https://floridadep.gov/dear/water-quality-assessment
 
 Bioassessment Program Content(https://floridadep.gov/program-content/DEAR/Bioassessment)
 
 ### [Division of Water Resource Management](https://floridadep.gov/Water)
 
-https://floridadep.gov/water/engineering-hydrology-geology/content/mining-and-mitigation-technical-support
+[mining-and-mitigation-technical-support](https://floridadep.gov/water/engineering-hydrology-geology/content/mining-and-mitigation-technical-support
 
-https://floridadep.gov/water/engineering-hydrology-geology/content/coastal-engineering-and-geology-group
+[coastal-engineering-and-geology-group](https://floridadep.gov/water/engineering-hydrology-geology/content/coastal-engineering-and-geology-group
 
-https://floridadep.gov/water/engineering-hydrology-geology/content/florida-dam-safety-program
+[florida-dam-safety-program]https://floridadep.gov/water/engineering-hydrology-geology/content/florida-dam-safety-program
 
-https://floridadep.gov/water/engineering-hydrology-geology/content/stormwater-support
+[stormwater-support]https://floridadep.gov/water/engineering-hydrology-geology/content/stormwater-support
 
-https://floridadep.gov/water/beaches
+[beaches]https://floridadep.gov/water/beaches
 
-Division of Waste Management(https://floridadep.gov/waste)
+[Division of Waste Management](https://floridadep.gov/waste)
 
-Site Investigation Section(https://floridadep.gov/waste/waste-cleanup/content/site-investigation-section)
+[Site Investigation Section](https://floridadep.gov/waste/waste-cleanup/content/site-investigation-section)
 
-Petroleum Restoration Program(https://floridadep.gov/waste/petroleum-restoration)
+[Petroleum Restoration Program](https://floridadep.gov/waste/petroleum-restoration)
 
-Borwonfield Programm(https://floridadep.gov/waste/waste-cleanup/content/brownfields-program)
+[Borwonfield Programm](https://floridadep.gov/waste/waste-cleanup/content/brownfields-program)
 
 ## EPA
 
-Biological Assessment - Technical Assistance Documents for States, Tribes and Territories https://www.epa.gov/wqc/biological-assessment-technical-assistance-documents-states-tribes-and-territories
+[Biological Assessment - Technical Assistance Documents for States, Tribes and Territories] https://www.epa.gov/wqc/biological-assessment-technical-assistance-documents-states-tribes-and-territories
 
-Contracting with EPA https://www.epa.gov/contracts
+[Contracting with EPA] https://www.epa.gov/contracts
 
 ### EROSION AND SEDIMENT CONTROL (DESIGNER AND REVIEWER MANUAL)Link to document
 
 Bio-monitoring:
-o Treated water should be tested for acute (lethal) toxicity. Bioassays should be conducted by a
+Treated water should be tested for acute (lethal) toxicity. Bioassays should be conducted by a
 laboratory approved by the State of Florida. The performance standard for acute toxicity
 has no statistically significant difference in survival between the control and 100 percent
 chemically treated water. Acute toxicity tests should be conducted with the following
 species and protocols (or others approved by the State):
- Fin Fish; fathead minnow, Pimephales promelas or rainbow trout, Oncorhynchus
-mykiss.
- Water fleas; Ceriodaphnia dubia, Daphnia pulex, or Daphnia magna
- All toxicity tests should meet quality assurance criteria and test conditions in the
-most recent version of the EPA test method (EPA-821-R-02-012). Bioassays should
-be performed on the first five batches and on every tenth batch thereafter or as
-otherwise approved by the State. Failure to meet the performance standard should be
-immediately reported to the State.
+* Fin Fish; fathead minnow, Pimephales promelas or rainbow trout, Oncorhynchus mykiss.
+* Water fleas; Ceriodaphnia dubia, Daphnia pulex, or Daphnia magna
+* All toxicity tests should meet quality assurance criteria and test conditions in the most recent version of the EPA test method (EPA-821-R-02-012). Bioassays should be performed on the first five batches and on every tenth batch thereafter or as otherwise approved by the State. Failure to meet the performance standard should be immediately reported to the State.
 
-If your water supply is provided by private well, you should have your water tested for bacteria annually. If you are experiencing gastrointestinal illness, a microbiological analysis of your drinking water is recommended. http://alachua.floridahealth.gov/programs-and-services/environmental-health/drinking-water/microbiology-water-lab.html
+
 
 ## Companies
 
@@ -136,3 +121,15 @@ If your water supply is provided by private well, you should have your water tes
 [EPA](https://www.epa.gov/indoor-air-quality-iaq)
 
 [Florida HEalth Environmental Laboratories](http://www.floridahealth.gov/licensing-and-regulation/environmental-laboratories/index.html)
+
+[uBiome - Home page - A warm welcome to you](https://ubiome.com/)
+
+[DNA Genetic Testing & Analysis - 23andMe](https://www.23andme.com)
+
+[ID-GENE ecodiagnostics - Explore the genetic memory of water](http://id-gene.com/)
+
+[National Biomonitoring Program | CDC](https://www.cdc.gov/biomonitoring/index.html)
+
+[Helix - Follow Your DNA](https://www.helix.com/)
+
+[Ancestry® | Genealogy, Family Trees & Family History Records](https://www.ancestry.com/)
