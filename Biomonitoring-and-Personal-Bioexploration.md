@@ -26,3 +26,21 @@ Recopilar informació de la mida dels diferents genomes disponibles per a eukari
 [Helix - Follow Your DNA](https://www.helix.com/)
 
 [Ancestry® | Genealogy, Family Trees & Family History Records](https://www.ancestry.com/)
+
+## Florida Department of Environmental Protection
+
+Bioassessment of Florida's Aquatic Ecosystems https://floridadep.gov/dear/bioassessment/content/what-bioassessment
+
+BioAssement methods https://floridadep.gov/dear/bioassessment/content/bioassessment-methods
+
+Bioassessment Links https://floridadep.gov/dear/bioassessment/content/bioassessment-links
+
+Analytical Method Source https://floridadep.gov/dear/quality-assurance/content/analytical-method-source
+
+Quality Assurance https://floridadep.gov/DEAR/Quality-Assurance
+
+## EPA
+
+Biological Assessment - Technical Assistance Documents for States, Tribes and Territories https://www.epa.gov/wqc/biological-assessment-technical-assistance-documents-states-tribes-and-territories
+
+Contracting with EPA https://www.epa.gov/contracts
