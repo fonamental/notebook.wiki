@@ -18,7 +18,7 @@ The final aim though is to accumulate data that will allow us to inform about th
 
 ## Florida Department of Environmental Protection
 
-### Division of Environmental Assement and Restoration https://floridadep.gov/dear
+### [Division of Environmental Assement and Restoration](https://floridadep.gov/dear)
 
 * [Florida DEP Laboratory](https://floridadep.gov/DEAR/Florida-DEP-Laboratory)
 * [Bioassessment of Florida's Aquatic Ecosystems](https://floridadep.gov/dear/bioassessment/content/what-bioassessment)
@@ -58,6 +58,7 @@ The final aim though is to accumulate data that will allow us to inform about th
 ## CDC
 
 * [CDC](https://www.cdc.gov/infectioncontrol/guidelines/environmental/background/sampling.html)
+* [National Biomonitoring Program | CDC](https://www.cdc.gov/biomonitoring/index.html)
 
 ### EROSION AND SEDIMENT CONTROL (DESIGNER AND REVIEWER MANUAL)Link to document
 
@@ -75,7 +76,7 @@ Treated water should be tested for acute (lethal) toxicity. Bioassays should be 
 * [WRA](https://wra-ca.com/services/biology-consulting/biological-construction-monitoring/)
 
 ### Microbioloy testing
-* [Eurofins](https://www.eurofins.com/)/ [Testamerica](https://www.testamericainc.com/) / [EMLab P&K](https://www.emlab.com/)
+* [Eurofins](https://www.eurofins.com/) / [Testamerica](https://www.testamericainc.com/) / [EMLab P&K](https://www.emlab.com/)
 * [accugenlabs](http://www.accugenlabs.com/)
 * [Deibel Laboratories](https://www.deibellabs.com/)
 * [Florida Spectrum](http://www.flenviro.com/fsestemp7.html)
@@ -86,11 +87,11 @@ Treated water should be tested for acute (lethal) toxicity. Bioassays should be 
 * [Lucidean](https://www.lucideon.com/testing-characterization/microbiology-testing)
 * [Ground Water Science](https://groundwaterscience.com/resources/tech-article-library/96-primer-on-microbial-problems-in-water-wells.html)
 * [ASHE](http://www.ashe.org/compliance/ec_02_05_01/01/microbiological.shtml)
+* [ID-GENE](http://id-gene.com/)
 
 ### Personal bioexploration
-* [uBiome - Home page - A warm welcome to you](https://ubiome.com/)
-* [DNA Genetic Testing & Analysis - 23andMe](https://www.23andme.com)
-* [ID-GENE ecodiagnostics - Explore the genetic memory of water](http://id-gene.com/)
-* [National Biomonitoring Program | CDC](https://www.cdc.gov/biomonitoring/index.html)
-* [Helix - Follow Your DNA](https://www.helix.com/)
-* [Ancestry® | Genealogy, Family Trees & Family History Records](https://www.ancestry.com/)
+* [uBiome](https://ubiome.com/)
+* [23andMe](https://www.23andme.com)
+* [Helix](https://www.helix.com/)
+* [Ancestry](https://www.ancestry.com/)
+* [Animal Biome](https://www.animalbiome.com/)
