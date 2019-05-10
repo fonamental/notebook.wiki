@@ -29,6 +29,10 @@ Recopilar informació de la mida dels diferents genomes disponibles per a eukari
 
 ## Florida Department of Environmental Protection
 
+The state government funds local governments to carry on biomonitoring and environmental impact studies.
+
+[Florida DEP Laboratory]https://floridadep.gov/DEAR/Florida-DEP-Laboratory
+
 ### Division of Environmental Assement and Restoration https://floridadep.gov/dear
 
 Bioassessment of Florida's Aquatic Ecosystems https://floridadep.gov/dear/bioassessment/content/what-bioassessment
@@ -39,11 +43,17 @@ Bioassessment Links https://floridadep.gov/dear/bioassessment/content/bioassessm
 
 Analytical Method Source https://floridadep.gov/dear/quality-assurance/content/analytical-method-source
 
-Quality Assurance https://floridadep.gov/DEAR/Quality-Assurance
+Quality Assurance https://floridadep.gov/dear/quality-assurance 
 
 Algal Bloom Monitoring and Response Content(https://floridadep.gov/program-content/DEAR/Algal-Bloom)
 
-[Division of Water Resource Management](https://floridadep.gov/Water)
+https://floridadep.gov/dear/watershed-monitoring-section
+
+https://floridadep.gov/dear/water-quality-assessment
+
+Bioassessment Program Content(https://floridadep.gov/program-content/DEAR/Bioassessment)
+
+### [Division of Water Resource Management](https://floridadep.gov/Water)
 
 https://floridadep.gov/water/engineering-hydrology-geology/content/mining-and-mitigation-technical-support
 
@@ -55,8 +65,51 @@ https://floridadep.gov/water/engineering-hydrology-geology/content/stormwater-su
 
 https://floridadep.gov/water/beaches
 
+Division of Waste Management(https://floridadep.gov/waste)
+
+Site Investigation Section(https://floridadep.gov/waste/waste-cleanup/content/site-investigation-section)
+
+Petroleum Restoration Program(https://floridadep.gov/waste/petroleum-restoration)
+
+Borwonfield Programm(https://floridadep.gov/waste/waste-cleanup/content/brownfields-program)
+
 ## EPA
 
 Biological Assessment - Technical Assistance Documents for States, Tribes and Territories https://www.epa.gov/wqc/biological-assessment-technical-assistance-documents-states-tribes-and-territories
 
 Contracting with EPA https://www.epa.gov/contracts
+
+### EROSION AND SEDIMENT CONTROL (DESIGNER AND REVIEWER MANUAL)Link to document
+
+Bio-monitoring:
+o Treated water should be tested for acute (lethal) toxicity. Bioassays should be conducted by a
+laboratory approved by the State of Florida. The performance standard for acute toxicity
+has no statistically significant difference in survival between the control and 100 percent
+chemically treated water. Acute toxicity tests should be conducted with the following
+species and protocols (or others approved by the State):
+ Fin Fish; fathead minnow, Pimephales promelas or rainbow trout, Oncorhynchus
+mykiss.
+ Water fleas; Ceriodaphnia dubia, Daphnia pulex, or Daphnia magna
+ All toxicity tests should meet quality assurance criteria and test conditions in the
+most recent version of the EPA test method (EPA-821-R-02-012). Bioassays should
+be performed on the first five batches and on every tenth batch thereafter or as
+otherwise approved by the State. Failure to meet the performance standard should be
+immediately reported to the State.
+
+## Companies
+
+Tierra Data https://www.tierradata.com/construction-biomonitoring.html
+
+Goldashich environmental http://goldasichenvironmental.com/s-environmental-consulting.html http://goldasichenvironmental.com/s-additional-services.html
+
+WRA https://wra-ca.com/services/biology-consulting/biological-construction-monitoring/
+
+Eurofins (https://www.eurofins.com/)
+
+Testamerica(https://www.testamericainc.com/)
+
+EMLab P&K https://www.emlab.com/
+
+accugenlabs http://www.accugenlabs.com/
+
+Deibel Laboratories
