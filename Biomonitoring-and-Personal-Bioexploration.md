@@ -22,37 +22,37 @@ The final aim though is to accumulate data that will allow us to inform about th
 
 ### Division of Environmental Assement and Restoration https://floridadep.gov/dear
 
-[Florida DEP Laboratory]https://floridadep.gov/DEAR/Florida-DEP-Laboratory
+[Florida DEP Laboratory](https://floridadep.gov/DEAR/Florida-DEP-Laboratory)
 
-[Bioassessment of Florida's Aquatic Ecosystems https://floridadep.gov/dear/bioassessment/content/what-bioassessment
+[Bioassessment of Florida's Aquatic Ecosystems] (https://floridadep.gov/dear/bioassessment/content/what-bioassessment)
 
-[BioAssement methods https://floridadep.gov/dear/bioassessment/content/bioassessment-methods
+[BioAssement methods] (https://floridadep.gov/dear/bioassessment/content/bioassessment-methods)
 
-[Bioassessment Links https://floridadep.gov/dear/bioassessment/content/bioassessment-links
+[Bioassessment Links] (https://floridadep.gov/dear/bioassessment/content/bioassessment-links)
 
-[Analytical Method Source https://floridadep.gov/dear/quality-assurance/content/analytical-method-source
+[Analytical Method Source] (https://floridadep.gov/dear/quality-assurance/content/analytical-method-source)
 
-[Quality Assurance https://floridadep.gov/dear/quality-assurance 
+[Quality Assurance] (https://floridadep.gov/dear/quality-assurance) 
 
-[Algal Bloom Monitoring and Response Content(https://floridadep.gov/program-content/DEAR/Algal-Bloom)
+[Algal Bloom Monitoring and Response Content](https://floridadep.gov/program-content/DEAR/Algal-Bloom)
 
-[watershed-monitoring-section]https://floridadep.gov/dear/watershed-monitoring-section
+[watershed-monitoring-section](https://floridadep.gov/dear/watershed-monitoring-section)
 
-[water-quality-assessment]https://floridadep.gov/dear/water-quality-assessment
+[water-quality-assessment](https://floridadep.gov/dear/water-quality-assessment)
 
-Bioassessment Program Content(https://floridadep.gov/program-content/DEAR/Bioassessment)
+[Bioassessment Program Content](https://floridadep.gov/program-content/DEAR/Bioassessment)
 
 ### [Division of Water Resource Management](https://floridadep.gov/Water)
 
-[mining-and-mitigation-technical-support](https://floridadep.gov/water/engineering-hydrology-geology/content/mining-and-mitigation-technical-support
+[mining-and-mitigation-technical-support](https://floridadep.gov/water/engineering-hydrology-geology/content/mining-and-mitigation-technical-support)
 
-[coastal-engineering-and-geology-group](https://floridadep.gov/water/engineering-hydrology-geology/content/coastal-engineering-and-geology-group
+[coastal-engineering-and-geology-group](https://floridadep.gov/water/engineering-hydrology-geology/content/coastal-engineering-and-geology-group)
 
-[florida-dam-safety-program]https://floridadep.gov/water/engineering-hydrology-geology/content/florida-dam-safety-program
+[florida-dam-safety-program](https://floridadep.gov/water/engineering-hydrology-geology/content/florida-dam-safety-program)
 
-[stormwater-support]https://floridadep.gov/water/engineering-hydrology-geology/content/stormwater-support
+[stormwater-support](https://floridadep.gov/water/engineering-hydrology-geology/content/stormwater-support)
 
-[beaches]https://floridadep.gov/water/beaches
+[beaches](https://floridadep.gov/water/beaches)
 
 [Division of Waste Management](https://floridadep.gov/waste)
 
@@ -64,23 +64,17 @@ Bioassessment Program Content(https://floridadep.gov/program-content/DEAR/Bioass
 
 ## EPA
 
-[Biological Assessment - Technical Assistance Documents for States, Tribes and Territories] https://www.epa.gov/wqc/biological-assessment-technical-assistance-documents-states-tribes-and-territories
+[Biological Assessment - Technical Assistance Documents for States, Tribes and Territories] (https://www.epa.gov/wqc/biological-assessment-technical-assistance-documents-states-tribes-and-territories)
 
-[Contracting with EPA] https://www.epa.gov/contracts
+[Contracting with EPA](https://www.epa.gov/contracts)
 
 ### EROSION AND SEDIMENT CONTROL (DESIGNER AND REVIEWER MANUAL)Link to document
 
 Bio-monitoring:
-Treated water should be tested for acute (lethal) toxicity. Bioassays should be conducted by a
-laboratory approved by the State of Florida. The performance standard for acute toxicity
-has no statistically significant difference in survival between the control and 100 percent
-chemically treated water. Acute toxicity tests should be conducted with the following
-species and protocols (or others approved by the State):
-* Fin Fish; fathead minnow, Pimephales promelas or rainbow trout, Oncorhynchus mykiss.
-* Water fleas; Ceriodaphnia dubia, Daphnia pulex, or Daphnia magna
+Treated water should be tested for acute (lethal) toxicity. Bioassays should be conducted by a laboratory approved by the State of Florida. The performance standard for acute toxicity has no statistically significant difference in survival between the control and 100 percent chemically treated water. Acute toxicity tests should be conducted with the following species and protocols (or others approved by the State):
+* Fin Fish; fathead minnow, _Pimephales promelas_ or rainbow trout, _Oncorhynchus mykiss_.
+* Water fleas; _Ceriodaphnia dubia_, _Daphnia pulex_, or _Daphnia magna_
 * All toxicity tests should meet quality assurance criteria and test conditions in the most recent version of the EPA test method (EPA-821-R-02-012). Bioassays should be performed on the first five batches and on every tenth batch thereafter or as otherwise approved by the State. Failure to meet the performance standard should be immediately reported to the State.
-
-
 
 ## Companies
 
