@@ -72,7 +72,7 @@ Treated water should be tested for acute (lethal) toxicity. Bioassays should be 
 
 ### Construction biomonitoring
 * [Tierra Data](https://www.tierradata.com/construction-biomonitoring.html)
-* [Goldashich Environmental Consulting](http://goldasichenvironmental.com/s-environmental-consulting.html) / [Goldashich Environmental Other Services] http://goldasichenvironmental.com/s-additional-services.html
+* [Goldashich Environmental Consulting](http://goldasichenvironmental.com/s-environmental-consulting.html) / [Goldashich Environmental Other Services](http://goldasichenvironmental.com/s-additional-services.html)
 * [WRA](https://wra-ca.com/services/biology-consulting/biological-construction-monitoring/)
 
 ### Microbioloy testing
