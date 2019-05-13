@@ -1,14 +1,14 @@
 # Coral Reef Research 2
 
 Date: Apr 24, 2019
-Tags: Outeach
+Attendants: Andrew Baker, Nikki Traylor-Knowles, and Javier del Campo
 
 # Agenda
 
 ---
 
 ## Coral Reef Research Website.
-* Website OK. Find the right place to host it.
+* Communication is OK to provide us with a website or we can get one ourselves.
 * We need to come up with a structure for the website.
 * Instagram and Twitter accounts OK.
 * Merging websites and accounts under Coral Reef Research.
@@ -30,19 +30,19 @@ Tags: Outeach
 
 ## Coral Reef Research Website
 
-* Website Nader cascade hosted Miami.edu.
-* List of coral reef researchers.
+* We agreed to host the website at miami.edu, so it will use Cascade as a content manager.
+* List of coral reef researchers at UM.
 
 ## Coral Reef Research Logo
 
-* Logo competition
+* Logo competition among students and maybe later 
 
 ## Coral Research Outreach Projects
 
-* Deade coral more info not excited
-* Collective nouns for sharks. Collective noun for corals.
+* Dead coral more info not excited
+* Campaign to propose a collective noun for corals as it was done in the past for sharks.
 * Symposia of UM Coral Reef Researchers. Reach the Moore Foundation for that.
-* *** Florida Coral Reef Society ***
+* Explore the possibility of becoming the promoters of a future Florida Coral Reef Society.
 
 # Action Items
 
