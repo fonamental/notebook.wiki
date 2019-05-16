@@ -13,16 +13,16 @@ Attendants: Andrew Baker, Nikki Traylor-Knowles, and Javier del Campo
 
 ---
 
-## Coral Reef Research Website.
-* Communication is OK to provide us with a website or we can get one ourselves.
+## Coral Reef Research Website
+* Communications (RSMAS) says that they will provide us with a website or we can get one ourselves.
 * We need to come up with a structure for the website.
-* Instagram and Twitter accounts OK.
-* Merging websites and accounts under Coral Reef Research.
-* Brand: Coral Reef Research at the Rosenstiel School.
-* Find an intern to manage the site and the social media.
-* Lure Diego to bring Rescue a Reef to the site.
+* We are allowed to have Instagram and Twitter accounts.
+* Communications (RSMAS) suggested merging our websites and social media accounts under Coral Reef Research.
+* Suggested brand for the initiative: Coral Reef Research at the Rosenstiel School.
+* We need to find an intern to manage the site and the social media.
+* Ask Diego to think about adding Rescue a Reef to the Coral Reef Research site.
 ## Coral Reef Research Logo.
-* We can have a logo, but If we succeed we might need to trademark it and sell it to UM.
+* We can have a logo, but if we succeed we might need to trademark it and sell it to UM (told by Diana Udel, that happened to the Shark Research Logo). Also, the logo can't use the "U".
 * Hiring somebody to design the logo.
 ## Coral Research Outreach Projects
 * Dead Coral Pantone.
@@ -36,8 +36,8 @@ Attendants: Andrew Baker, Nikki Traylor-Knowles, and Javier del Campo
 
 ## Coral Reef Research Website
 
-* We agreed to host the website at miami.edu, so it will use Cascade as a content manager.
-* List of coral reef researchers at UM.
+* We agreed to host the website at miami.edu, so it will use Cascade as a content manager and it will be free. Javier can be in charge to set it up with Nadia.
+* Build a list of coral reef researchers at the University of Miami thinking about the possibility of inviting them to join Coral Reef Research in the future
 
 ## Coral Reef Research Logo
 
@@ -54,8 +54,8 @@ Attendants: Andrew Baker, Nikki Traylor-Knowles, and Javier del Campo
 
 ---
 
-- [ ]  Prepare a website map.
-- [ ]  Nurture the idea of a UM Coral Reef Symposia.
-- [ ]  Maybe CRR at UM as a brand.
-- [ ]  Paying somebody in the labour half an undergrad from communication or an MPS. Neil.
-- [ ]  Logo competition.
+- [ ]  Prepare a website map (Javier)
+- [ ]  Nurture the idea of a UM Coral Reef Symposia (Everybody)
+- [ ]  If we decide to invite researcher that are not at RSMAS, maybe the band should be CRR at UM, think about pros and cons (Everybody).
+- [ ]  Thinking about the best way to find an intern to manage the CRR website and social media (Paying somebody, fins an undergrad from Communications, sombody from MPS. MAybe talk to Neil Hammerschlag about what they do at Shark Research)
+- [ ]  Logo competition among our students.
