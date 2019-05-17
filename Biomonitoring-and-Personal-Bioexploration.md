@@ -7,12 +7,12 @@ The final aim though is to accumulate data that will allow us to inform about th
 
 ## Possible stakeholders
 
-* Federal Government
-* Estate Governments
+* Federal Government.
+* Estate Governments.
 * Local Governments. In Florida, maybe elsewhere too, the estate funds local governments to carry on biomonitoring and environmental impact studies.
-* Hospitals
-* Developers
-* Manufacturers
+* Hospitals.
+* Developers.
+* Manufacturers.
 * Individuals. If your water supply is provided by a private well, you should have your water tested for bacteria annually. If you are experiencing gastrointestinal illness, microbiological analysis of your drinking water is recommended. http://alachua.floridahealth.gov/programs-and-services/environmental-health/drinking-water/microbiology-water-lab.html
 
 
