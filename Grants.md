@@ -12,6 +12,7 @@
 
 ## Phylantropies
 * [Schmidt Ocean](https://schmidtocean.org/apply/)
+* [Human Frontiers Science PRogram Young INvestigators Research Grants](https://www.hfsp.org/funding/hfsp-funding/research-grants) Letter of INtent Arounf the end of March 2020
 
 
 ## Young INvestigators / Early Career
