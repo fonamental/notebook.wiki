@@ -1,4 +1,16 @@
 ## US Agencies
  * [NSF](https://github.com/fonamental/Notebook/wiki/NSF)
+* [DOE Joint Genome Institue CSP Annual Call](https://jgi.doe.gov/user-programs/program-info/csp-overview/csp-annual-call/) Annual / Opens in February, LOI April, Full Proposals June
+* [DOE Joint Genome Institue CSP New Investigator](https://jgi.doe.gov/user-programs/program-info/csp-overview/csp-new-investigator/) Twice yearly, proposals due Sep 4 2019
+
+## Bilateral
+*  [Czech INvest INTER-ACTION programe for Czech and American participants](http://www.czech-research.com/category/call-for-proposals/)
 
 ## Phylantropies
+* [Schmidt Ocean](https://schmidtocean.org/apply/)
+
+
+## Young INvestigators / Early Career
+
+*[Beckman Young Investigators Program Information](http://www.beckman-foundation.org/programs/beckman-young-investigators-program-information) **2020 Application Deadline: August 9, 2019 at 5 PM Pacific** 
+
