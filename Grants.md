@@ -3,6 +3,9 @@
 * [DOE Joint Genome Institue CSP Annual Call](https://jgi.doe.gov/user-programs/program-info/csp-overview/csp-annual-call/) Annual / Opens in February, LOI April, Full Proposals June
 * [DOE Joint Genome Institue CSP New Investigator](https://jgi.doe.gov/user-programs/program-info/csp-overview/csp-new-investigator/) Twice yearly, proposals due Sep 4 2019
 
+## University of Miami
+* [U-link](http://ulink.miami.edu/apply/index.html) September 3, 2019 – Letter of Intent (LOI) due
+
 ## Bilateral
 *  [Czech INvest INTER-ACTION programe for Czech and American participants](http://www.czech-research.com/category/call-for-proposals/)
 
