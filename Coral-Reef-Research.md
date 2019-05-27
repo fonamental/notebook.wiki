@@ -59,3 +59,8 @@ Attendants: Andrew Baker, Nikki Traylor-Knowles, and Javier del Campo
 - [ ]  If we decide to invite researcher that are not at RSMAS, maybe the band should be CRR at UM, think about pros and cons (Everybody).
 - [ ]  Thinking about the best way to find an intern to manage the CRR website and social media (Paying somebody, fins an undergrad from Communications, sombody from MPS. MAybe talk to Neil Hammerschlag about what they do at Shark Research)
 - [ ]  Logo competition among our students.
+
+
+Coral Doctors (Kids Book)
+
+Coral Reef Academy (Summer Program like shark academy) https://ssp.dcie.miami.edu/program-information/academic-landing/um-academies/index.html
