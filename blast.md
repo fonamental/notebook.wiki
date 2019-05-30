@@ -146,3 +146,10 @@ grep '^>' sequence-1.fasta
 
 
 blastn -task blastn -query xaf -db /scratch/hii-894-aa/DBS_nr/env_nt -out nt_xaf_0 -outfmt 6 -evalue 10 -max_target_seqs 1 -num_threads 8
+
+## Fragment recruiting
+
+Based on what Rush et al dit at the Sorcerer II paper (add reference here)
+
+
+blastn -dust "20 64 1" -lcase_masking -num_threads 2 -evalue 1e-4 -outfmt "6 qseqid qlen qseq length bitscore qcovs evalue pident sseqid" -db diplosags -perc_identity 80 -qcov_hsp_perc 100 -query CAM_PROJ_GOS.reads.fa -out GOS80100reads.out
