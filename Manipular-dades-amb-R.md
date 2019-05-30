@@ -1,32 +1,10 @@
-
 OTU table
 
-OTU ID
-CM01_16W
-CM01_26W
-…
-PM12_I
-
-
-Consensus Lineage
-0
-0
-0
-…
-0
-"Root;Bacteria;Firmicutes;""Clostridia"";Clostridiales;""Lachnospiraceae"""
-1
-0
-0
-…
-0
-Root;Bacteria;Bacteroidetes;Bacteroidetes;Bacteroidales
-2
-0
-0
-…
-0
-Root;Bacteria;Firmicutes;""Clostridia"";Clostridiales;""Lachnospiraceae"””
+|OTU ID|CM01_16W|CM01_26W|…|PM12_I|Consensus Lineage|
+|-|-|-|-|-|-|
+|0|0|0|…|0|"Root;Bacteria;Firmicutes;""Clostridia"";Clostridiales;""Lachnospiraceae"""|
+|1|0|0|…|0|Root;Bacteria;Bacteroidetes;Bacteroidetes;Bacteroidales|
+|2|0|0|…|0|Root;Bacteria;Firmicutes;""Clostridia"";Clostridiales;""Lachnospiraceae"””|
 
 d = read.table(’otu_table.txt', header=T, row.names=1, sep='\t')
 
@@ -98,38 +76,11 @@ d.phylum = otu2taxonomy(d,level=3,taxa=taxa.names)
 
 Mapping file
 
-SampleID
-…
-Treatment
-Gender
-Week
-Location
-Mouse
-…
-CM01_C
-…
-C
-M
-30
-Cecal
-C1
-…
-CM02_C
-…
-C
-M
-30
-Cecal
-C2
-…
-CM03_C
-…
-C
-M
-30
-Cecal
-C3
-…
+|SampleID|…|Treatment|Gender|Week|Location|Mouse|…|
+|-|-|-|-|-|-|-|-|
+|CM01_C|…|C|M|30|Cecal|C1|…|
+|CM02_C|…|C|M|30|Cecal|C2|…|
+|CM03_C|…|C|M|30|Cecal|C3|…|
 
 
 
