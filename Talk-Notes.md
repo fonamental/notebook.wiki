@@ -18,3 +18,27 @@
 * trait based
 
 * models for corals.Myelination?Fundamental ecological functions: Recycling - Trophic transfer - Export
+
+
+## EESAquatic notes
+
+Fagocitosis genes
+Vacuolar HTPase
+
+
+Plot this infor in a tree
+Phototrophs
+Mixotrophs
+Acquired phototrophy
+Heterotrophy 
+Osmotrophs
+Predators
+
+Blast genome sequense 10-5 value cutoff
+
+
+MARGALEF’S MANDALA
+
+Is not just a separation of dunctional groups but phylogenetic groups…
+Plot the Mandala on a tree of eukaryotes.
+Recreate the Margalef mandala thorugh experimets and the use amplicon data to look at the dominant communities.
