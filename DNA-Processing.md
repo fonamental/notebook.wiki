@@ -364,3 +364,127 @@ Important Considerations
 4. In Step 7, it is important that the plate not rub against any surfaces in the shaker.
 5. Make sure that the alpha-numeric grid is in the same orientation across all the plates.  On a few occasions we have noticed that the sticker is not always in the same position on the plate.
 
+
+Sequencing on UPF services using BIGDYE TERMINATOR Version
+3.0 (Applied Biosystems).
+
+1. Previously:
+
+-Purify PCR products before sequencing (any method that removes dNTPs and primers should work); p.e Qiagen kit. 
+-Quantify (by agarose gel with Mass Ladder; see chapter III) the amount of purified DNA­PCR product. The sequencing reaction needs 10-30 ng/µl of PCR product.
+
+2. Sequencing reation: 
+
+2a. Reaction volume (for 1 reaction):
+
+x µl DNA template (between 3 and 5,4 µl) (Put the µl needed for the DNA required. After this, add MQ H2O until 5,4µl)
+3 µl Terminator Ready Reaction Mix
+1,6 µl Primer 2µM (3,2pmol) 
+Total volume: 10 µl 
+
+2b. Mix well
+
+3. Cycle sequencing programme for plasmids and PCR products:
+
+
+
+
+
+
+94 ºC
+3 min
+ 
+25x
+
+
+96ºC
+10 sec
+rapid thermal ramp
+
+
+
+
+50ºC
+5 sec
+rapid thermal ramp
+
+
+
+
+60ºC
+4 min
+rapid thermal ramp
+
+
+
+
+4ºC
+∞
+rapid thermal ramp
+
+
+Hold at 4 ºC until purify (the same day).
+
+4.      Spin down the contents of the tubs in a microcentrifuge.
+5.      Prepare the microcentrifuge at 4ºC with the “Fast Cool” option.
+6.     Ethanol Precipitation in microcentrifuge tubes 
+
+6a. Pipet the entire contents of each extension reaction into a 1,5ml microcentrifuge tub and add 10 µl d H2O. 
+6b. Add 80µl of the following to each sequence: 13,8 µl MQ H2O + 63.25µl of non-denaturated 96% ethanol + 3µl NaAc 3M pH 4,6 
+6c. Vortex briefly. 
+6d. Leave the tubes at room temperature for 15 minutes. 
+6e. Spin the tubes 20 minutes at 14.000 rpm (4ºC).
+!!Mark the orientation of the tubes.
+!!Proceed next step immediately. Keep tubes in ice. 
+6f. Carefully aspirate the supernatants with a pipet (yellow tip). Pellet may not be visible. 
+6g. Add 250 µl of cold 70% ethanol. 
+6h. Spin 5 minutes at 14.000rpm (4ºC). Tubes in the same orientation as in step 5. 
+6i. Aspirate supernatants carefully as in step 6 (yellow tip). Spin one more time in order to recuperate ethanol that rests in the walls of tubes and aspirate again (white tips). 
+6j. Dry the samples under a lamp for 10-15 minutes or to dryness. Alternatively, place the tubes at 37ºC for 5 minutes. It is also possible to dry them at room temperature. Be sure there is not any drop of ethanol left into the tubes. 
+6k. Fill up the “Sol.licitud de seqüenciació”, make a copy to keep in the ICM and bring the samples to the UPF sequencing service (Parc de Recerca Biomèdica).
+
+Details:
+
+Dry pellets may be store at -20ºC for one year (max.). Take into account that in the precipitation step, the terminators are in the ethanol, so you should eliminate the ethanol wihout evaporating. The ethanol should be of high quality and recently open. We recommend to aliquot some 96% and 70% ethanol and keep them at –20ºC.
+
+Sending PCR products to MACROGEN (Korea or Europe) to be purified and sequenced
+
+1.Prepare your Samples and the Primer. Put in 0,5ml tubes and cover caps with parafilm.
+Send them at RT into a protected envelope. Samples: PCR products (purified or not) 30-50 ng/µl, total volum 20µl aprox. Primer: Send and aliquot of 5 µM (2µl per reaction are needed). Inside the envelope, add a paper with the sample specifications: name of the samples and total number of samples, characteristics (p.e: bac/euk, 18S or 16S, clone/dgge band, purified/not purified, µl aprox.) and the primer to be used (sequence, total volum and concentration). Address: Address:
+
+Contact: Ms Julie Yi Macrogen Inc. Macrogen Europe 10F, World Meridian Center Meibergreef 39 60-24 Kasan-dong 1105AZ AMSTERDAM Kumchun-ku Seoul The Netherlands Korea 153-023 Tel:+31 205665472 Tel:+82-2-2113-7043 europe@macrogen.com
+
+2.Call to FEDEX  902 100 871 to arrange shippment (minimun 2 hours before). Fedex
+account number for Macrogen: 2644 4295 8 Documentation needed for the shippment: -Fedex tracking documentation (provided by fedex). -Proforma invoice (original + 3 copies). -Toxic substances control act certification (original + 3 copies).
+
+3. Send an e-mail to info@macrogen.com informing about shipping. Attach the order excell file. Attach the invoice word file.
+
+
+
+Amplification:
+
+Reaction
+
+1,25 microlitres  de buffer (MgCl2), 
+0,25 microlitres de dNTPs
+0,35 microlitres de cada Primer F
+0,35 microlitres de cada Primer R
+0,1 microlitre de TAQpolimerasa.
+8,45 water
+1 sample
+
+Sequencing
+
+Els de secuanciació treballen amb 300 nanograms de ADN o de plasmidi o el que vulguis enviar a sequenciar.  
+
+Reaction
+
+3 microlitres de 5xBuffer, 1
+1 microlitre de BIGDYE, 
+0,5 microlitres de Primer, 
+1 ul el DNA corresponent a 300 nanograms segons la concentració
+H2O fins a 20microlitres.
+
+
+
+
