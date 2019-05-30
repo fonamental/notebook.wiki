@@ -132,3 +132,12 @@ Physical has to be done by a physician
 
 ## Public transportation to RSMAS.
 *Who owns the buses?
+
+## ISOP ideas
+
+Idees ISOP
+
+Joc cartes ISOP
+Panell de feines ISOP
+Wiki Protists
+
