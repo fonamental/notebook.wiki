@@ -577,3 +577,173 @@ man command|read the online manual page for a command|
 |"screen -S ""name of screen"""|Open screen (to run process on remote location while disconnecting the laptop)|
 |CTRL+A+D (after using screen command)|Detach screen: in this order!|
 |"screen -r ""name of screen"""|Re-attach screen|
+
+BLAST massiu colosse
+
+#Run N parallel blasts (the max numer is 200)
+
+```
+[delcampo@colosse2 Chromera_genome]$ python paralel_blast.py Cvelia.V1.gene.na.oneline.fasta 150
+```
+-----------
+
+#donar permissos d’escriptur a i lectura a una carpeta
+```
+chmod 777 folder
+```
+#Aqui hi ha les DB de nucleotides  blast a colosse
+```
+/scratch/hii-894-aa/DBS_nr/nt
+```
+#Aqui hi ha les DB de proteines  blast a colosse
+```
+/scratch/hii-894-aa/DBS_nr/
+```
+#Aqui hi ha les DB de metagenomes  blast a colosse
+```
+/scratch/hii-894-aa/DBS_nr/env_nt
+```
+
+#Conectar a l'sftp
+```
+[delcampo@colosse2 ~]$ sftp javier@bigdaddy.zoology.ubc.ca
+```
+#Upload file through sftp
+```
+sftp> put Cvelia.V1.gene.na.fasta
+```
+#Baixar quelcom per sftp
+```
+sftp javier@bigdaddy.zoology.ubc.ca
+sftp> get ARL.phy
+sftp> exit
+```
+#Pujar quelcom per sftp
+```
+sftp delcampo@colosse.clumeq.ca
+```
+
+```
+sftp> put RAxML*
+```
+                                                                                              ```                             
+sftp> exit
+```
+#Moduls disponibles a Colosse
+```
+module avail
+```
+#cridar moduls com per exemple openmpi
+```
+module load mpi/openmpi/1.6.4_gcc
+```
+#Editar script de llançament
+```
+vi submit_mpi.sh 
+```
+#Executar script de llançament
+```
+msub submit_mpi.sh 
+```
+#Consultar estat del treball llençat
+```
+qstat
+```
+#Consultar estat de tots els treballs llençats
+```
+qstat -all
+```
+#Consultar treballs per executar per l'usuari delcampo
+```
+showq -u delcampo
+```
+#Consultar treballs per executar per tothom
+```
+showq
+```
+#Cancel·lar un procés (cal indicar el número del procés "JOBISD"
+```
+canceljob "JOBID"
+```
+#biocluster
+
+1)  (creas el tunel en la red del centro)
+```
+ssh -N -f -L 2222:biocluster:22 jdelcampo@triton.cmima.csic.es   #(te preguntara algo seguramente y pones "yes", solo la 1era vez)
+```
+2) (entras en el biocluster)
+```
+ssh jdelcampo@localhost -p 2222            #  (te preguntara algo seguramente y pones "yes", solo la 1era vez)
+```
+password: jdelcampo13
+
+#copiar a bicluster
+```
+scp -P 2222 -r /Users/fonamental/Desktop/CHL1.zip jdelcampo@localhost:/home/jdelcampo/data/minorisags
+```
+#copiar de biocluster
+```
+scp -P 2222 -r jdelcampo@localhost:/scratch/jdelcampo/SAGs/malasag/Malasezzia /Users/fonamental/Desktop/Databases
+```
+#Entrat al meu imac
+```
+ssh -N -f -L 2222:161.111.137.229:22 jdelcampo@triton.cmima.csic.es
+
+ssh fonamental@localhost -p 2222
+```
+#decompress a .tar file and send the decompressed files to another directory
+```
+tar -xf delCampo18S_1.tar -C newdelCampo18S/
+```
+#decompress a .zip file and sent the fles to another directory
+```
+unzip delCampo18S_2.zip -d newdelCampo18S/
+```
+#recname multiple files, in this case erasing the hyphens
+```
+for file in *-*; do
+  mv $file "${file//-/}"
+done
+```
+#recname multiple files, in this substituting hyphens by o
+```
+for file in *-*; do mv $file "${file//-/o}"; done
+```
+
+Option 1: Modificar la Path
+
+#Determinar quines paths tenim definides
+
+echo $PATH
+
+#Obrir l’arxiu etc/paths fent servir l’editor pico
+
+sudo pico /etc/paths
+
+#Introduïr la path fins al programa (pex):
+
+/Users/fonamental/usearch
+
+
+Option 2 How to make a Path to be able to execute a program from any folder
+
+PATH=$PATH:/Users/Massana/Desktop/Quotidianitats/Molecular/RAxML-7.0.4
+export PATH
+
+Renaming the binary file
+
+It can be tedious to type a hard-to-remember long name like usearch6.0.98_i86linux32. I recommend renaming the binary file to usearch. Under Linux and OSX, you can do this by using the mv command or by creating a symbolic link using the ln command. For example:
+
+ln -s usearch6.0.98_i86linux32 usearch
+
+Using a symbolic link has the advantage that the original name is preserved and will be shown by the ls -l command, e.g:
+
+ls -l usearch
+
+lrwxr-xr-x 1 robert admin 26 2012-07-19 08:55 usearch -> usearch6.0.98_i86linux32
+
+Execute permissions
+Under Linux and OSX you must ensure that you have read and execute permissions for the binary file. If needed, use the chmod command to set the execute bit, e.g.:
+chmod +x /usr/bin/usearch6.0.98_i86linux32
+
+PATH=$PATH:/Users/fonamental/macqiime export PATH
