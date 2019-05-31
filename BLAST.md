@@ -1,3 +1,38 @@
+### Build a BLAST DB
+
+```
+makeblastdb -in 8.37_scaffolds.final.fasta -dbtype nucl -out diplo37
+```
+
+### BLAST Taxonomy Annotation (Silva, PR2, Genabank) 
+#### If you set outfmt to any option <=4 set both -num_descriptions and -num_alignments to 1, If you set outfmt to any option >4 set -max_target_seqs to 1
+
+```
+blastn -task megablast -num_threads 4 -outfmt "6 qseqid qlen length bitscore qcovs evalue pident sseqid" -db DBNAME -max_target_seqs 1 -query QUERY.fasta -out QUERY.out
+```
+```
+blastn -task megablast -num_threads 4 -outfmt "4 qseqid qlen length bitscore qcovs evalue pident sseqid" -db DBNAME -num_descriptions 1 -num_alignments 1 -query QUERY.fasta -out QUERY.out
+```
+
+### BLAST short reads recruitment
+
+```
+blastn -task megablast -num_threads 4 -outfmt "6 qseqid qlen length bitscore qcovs evalue pident sseqid slen sseq" -db tara.v9.full.otu -perc_identity 97 -query Colp-33_SSU.fasta -out Colp-33_SSU.out
+```
+
+### BLAST netagenomes reads recruitment
+
+```
+blastn -num_threads 4 -outfmt "6 qseqid qlen qseq length bitscore evalue qcovs pident sseqid" -db diplosags -max_target_seqs 1 -max_hsps 1 -perc_identity 80 -qcov_hsp_perc 80 -query CAM_PROJ_GOS.asm.fa -out GOS8080asm.out
+```
+
+### TaxSAGs
+
+```
+blastn -task megablast -num_threads 8 -outfmt "6 qseqid sseqid pident length qcovs mismatch qstart qend sstart send evalue bitscore sacc stitle sscinames scomnames sblastnames sskingdoms" -db /scratch/NCBI_NT/nt -max_target_seqs 1 -query contigs.masked_repeatmasker_trnascan_min1kb.fna -out malabis.out
+```
+
+
 Preparar database
 
 makeblastdb -in BioMarKs_V4.fasta -dbtype nucl -out BioMarKs_V4_Blast 
