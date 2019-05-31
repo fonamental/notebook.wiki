@@ -96,3 +96,18 @@ Treated water should be tested for acute (lethal) toxicity. Bioassays should be 
 * [Ancestry](https://www.ancestry.com/)
 * [Animal Biome](https://www.animalbiome.com/)
 * [Phylagen](https://phylagen.com/)
+
+
+### WHY START-UPS FAIL
+The technology data-analysis company CB Insights in New York City reviews post-mortem reports by founders, investors and journalists. Here are the most common reasons that it cites for start-up failures:
+
+* No market need
+* Ran out of cash
+* Not the right team
+* Was out-competed
+* Pricing or cost issues
+* User-unfriendly product
+* Product without a business model
+* Ineffective marketing
+* Customers were ignored
+* Product was mistimed
