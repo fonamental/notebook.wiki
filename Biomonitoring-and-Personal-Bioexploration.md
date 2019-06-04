@@ -161,3 +161,9 @@ The technology data-analysis company CB Insights in New York City reviews post-m
 * Ineffective marketing
 * Customers were ignored
 * Product was mistimed
+
+
+Hospitals
+*Legionella
+*Opportunistic pathogens
+Fungi (yeats and molds)
