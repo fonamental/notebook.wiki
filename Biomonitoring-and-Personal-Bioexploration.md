@@ -163,7 +163,145 @@ The technology data-analysis company CB Insights in New York City reviews post-m
 * Product was mistimed
 
 
-Hospitals
-*Legionella
-*Opportunistic pathogens
-Fungi (yeats and molds)
+* Hospitals
+  * Legionella
+  * Opportunistic pathogens
+  * Fungi (yeasts and molds)
+
+* Food Microbiology
+  * Aerobic Plate Count
+  * Anaerobic Plate Count
+  * Aflatoxin
+  * Bacillus cereus
+  * Bacterial Identification
+  * Beta-Lactams (disk assay, or equivalent)
+  * Campylobacter (Plating / rapids)
+  * Clostridium botulinum toxin
+  * Clostridium perfringens count
+  * Clostridium perfringens toxin
+  * Coliform counts (VRBA / MPN / membrane filter /petrifilm)
+  * E.coli Counts(VRBA MUG / MPN /membrane filter / petrifilm)
+  * E.coli 0157:H7 Counts (plating)
+  * E.coli 0157:H7 Qualitative (ELISA / PCR)
+  * E.coli 0157:H7 Confirmation
+  * E.coli verotoxins
+  * Enterobacteriaceae Count
+  * Enterococci Count(Plating / membrane filter)
+  * Food Poisoning Screens
+  * Gram Stains
+  * Iron Bacteria
+  * Lactic Acid Bacteria Count(Plating / probiotic / Heterofermentative/ MPN)
+  * Legionella
+  * Listeria spp.(FDA-BAM / USDA-FSIS / ELISA / PCR, MPN)
+  * Listeria serotyping
+  * Microscopic evaluation
+  * Mold identification (species)
+  * Mycotoxins
+  * Probiotic counts
+  * Propionibacteria
+  * Pseudomonas Count (Plating / membrane filter)
+  * Psychrotrophic Count
+  * Salmonella spp.(FDA-BAM / USDA-FSIS / ELISA/ PCR / MPN)
+  * Salmonella serotyping
+  * Shigella
+  * Spores(Aerobic / anaerobic / flat sour /sulfide spoilage / rope / thermophiles)
+  * Staphylococcus aureus(Coagulase positive / USP /thermonuclease / heat stable)
+  * Staphylococcus toxins(Enterotoxin /toxins A, B, C1 ,C2 ,C3 ,D, E)
+  * Thermophilic Count
+  * Vibrio
+  * Yersinia spp.(Confirmation of pathgenicity)
+  * Yeast identification (species)
+  * Yeast and Mold Count(Plating / various rapids / osmophilic)
+
+* Pharma
+  * USP Microbial Enumeration Tests <61>
+  * - Aerobic Plate Count
+  * - Total Yeast and Mold Count
+  * - Preparatory (Suitability) testing
+  *  
+
+  * USP Microbial Limits test <62>
+  * - Salmonella sp
+  * - Bile-Tolerant Gram-Negative Bacteria (Enterobacteriaceae)
+  * - Pseudomonas sp
+  * - E.coli
+  * - S. aureus
+  * - Preparatory (Suitability) testing
+  * - Clostridia sp.
+  * - C. albicans
+  * - Other objectionable organisms
+
+  * USP Antimicrobial Effectiveness test <51>
+  * - Standard 5 USP suggested challenge organisms
+  * - Additional organisms upon request, Client supplied or from a Culture Collection (ATCC)
+
+  * Water testing
+  * - Total Aerobic Plate Count (Direct Count)
+  * - Total Aerobic Plate Count (Membrane Filtration)
+  * - Coliform - 10 tube MPN
+  * - Coliform - membrane filtration
+  * - Trending reports and analysis
+
+  * Environmental Monitoring
+  * - Monitoring of environmentally controlled areas by Deibel Associates
+  * - Sampling performed by Deibel Associates
+  * - Sampling performed by client
+  * - Trending reports and analysis
+
+  * Microbiological characterization / Identification
+  * - Microscopic Examination (Gram Stain, Spore Stain, etc.)
+  * - API Biochemical characterization
+  * - Phenotypical Differentiation
+  * Consultation services
+  * - Environmental monitoring
+  * - Cleaning Validations
+
+* Water microbiology
+  * Coliform 
+  * Fecal Coliform 
+  * Escherichia coli 
+  * Heterotrophic Plate Count
+  * Enterococci in Water
+
+
+Air Quality Testing
+Allergen Testing
+Analytical Testing
+Antimicrobial Testing
+Bacteria Testing
+Bioburden Testing
+Biofilm Testing
+Contaminant Identification
+Cosmetic Testing
+Disinfectant Testing
+Endotoxin Testing
+Environmental Testing
+Expert Witness Testimony
+Food Adulteration
+Food Testing
+Kill Time Study
+Kirby Bauer
+Litigation Support
+Marketing Claim Support
+Metalworking Fluids
+Method Development
+Microbial Identification
+Microbial Limit Test
+Microbial Induced Corrosion Testing
+Minimum Inhibitory Concentration (MIC)
+Mold Testing
+Pathogen Detection
+Personal Care Products
+Pharmaceutical Testing
+Plastics & Composites
+Product Efficacy
+Research Microbiology
+Specialized Testing
+Stability Testing
+Sterility Testing
+Textiles & Fabrics
+Virus Testing
+Water Testing
+Zone of Inhibition
+Pollen
+Algae
