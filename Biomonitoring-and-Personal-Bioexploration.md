@@ -1,8 +1,17 @@
+## Introduction to barcoding and metabarcoding
+
+## The metabarcoding pipeline
+
 ![alt text](https://github.com/fonamental/notebook/blob/master/img/pawloski01.png "Metabarcoding pipeline")
+
+## Barcoding strategies
+
+![alt text](https://github.com/fonamental/notebook/blob/master/img/bohmann01.png "Barcoding strategies")
+
+## The cost of barcoding compare with traditional biomonitoring methods
 
 ![alt text](https://github.com/fonamental/notebook/blob/master/img/aylagas01.png "Metabarcoding vs Traditional Biomonitoring Costs")
 
-![alt text](https://github.com/fonamental/notebook/blob/master/img/bohmann01.png "Barcoding strategies")
 
 The idea would be to offer two kinds of products in the first phase:
 
