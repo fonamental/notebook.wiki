@@ -1,6 +1,12 @@
+![alt text](https://github.com/fonamental/notebook/blob/master/img/pawloski01.png "Metabarcoding pipeline")
+
+![alt text](https://github.com/fonamental/notebook/blob/master/img/aylagas01.png "Metabarcoding vs Traditional Biomonitoring Costs")
+
+![alt text](https://github.com/fonamental/notebook/blob/master/img/bohmann01.png "Barcoding strategies")
+
 The idea would be to offer two kinds of products in the first phase:
 
-1. Institutional biomonitoring, like diatom index, tracking toxic species like cyanobacteria (green blue algal blooms) or Karenia brevis (red tides), tracking invasive species, tracking pathogens, or blind exploratory biomonitoring. This second option can be also offered at a personal or SME level.
+1. Institutional biomonitoring, like diatom index, tracking toxic species like cyanobacteria (green-blue algal blooms) or _Karenia brevis_ (red tides), tracking invasive species, tracking pathogens, or blind exploratory biomonitoring. This second option can be also offered at a personal or SME level.
 2. Personal biomonitoring and bioexploration kits to analyze/explore different environments from your gut to your pool, your food or your backyard.
 
 The second phase would lead to the ultimate aim of the venture, accumulate data that will allow us to inform about the correlation of certain organisms with certain conditions providing useful information for companies and governments.
@@ -14,12 +20,25 @@ The second phase would lead to the ultimate aim of the venture, accumulate data 
   * Animals
   * Plants
   * Built environments
-* Animal and plants monitoring (species detection and invasive-species detection, presence/absence and putative quantification). 
-  * Freshwater (Including snow or ice)
+* Animal and plants monitoring (species detection and invasive-species detection, presence/absence and putative quantification).
+  * Freshwater (Including snow or ice)![alt text](https://github.com/fonamental/notebook/blob/master/img/deiner01.png "Watersheds")
   * Seawater
   * Soil
   * Air
-  * Animal products (blood meal, faeces, honey) 
+  * Animal products (blood meal, faeces, honey)
+  * Endangered species identification. Surveys for federal and state threatened and endangered species for federal, state, municipal governments, or clients in the private sector. Protected species presence/absence, and complete biological inventories of vertebrates / invertebrate groups. 
+> The purpose of the U.S. Endangered Species Act (Act), passed by Congress in 1973, is to prevent the extinction of native and foreign animals and plants. The Endangered Species Act is under the administration of two federal agencies. The National Oceanic and Atmospheric Administration (NOAA), including the National Marine Fisheries Service (NMFS), are responsible for all endangered and threatened marine species. The United States Fish and Wildlife Service (USFWS) is responsible for freshwater fish and all other species. With some exceptions, the Act prohibits activities affecting these protected species unless authorized by a permit from the FWS or NMFS. The activities authorized by permits differ depending on whether the species is listed as endangered or threatened. An "endangered species" is defined as any animal or plant that is in danger of extinction. A "threatened species" is defined as any animal or plant that is likely to become endangered in the near future.
+* Fisheries management
+* Estuarine and Marine Habitat Assesment
+* Community composition
+* Invasive species
+* Water Quality
+* Marine Benthic Surveys. Benthic surveys are necessary to identify the abundance and diversity of important or rare species in the receiving environment.
+> National Environmental Policy Act (NEPA). The National Environmental Policy Act (NEPA) was enacted to: declare a national policy which will encourage productive and enjoyable harmony between man and his environment; to promote efforts which will prevent or eliminate damage to the environment and biosphere and stimulate the health and welfare of man; to enrich the understanding of the ecological systems and natural resources important to the Nation; and to establish a Council on Environmental Quality.
+* Conservation and management for sustainable fisheries and aquaculture, marine mammals, endangered species, and their habitats.
+* Water pollution.
+* Water quality surveys.
+* Biological Construction Monitoring. Careful biological construction monitoring is a critical component of any construction project where sensitive resources are present. WRA has conducted biological monitoring for residential, commercial, and industrial sites as well as in support of municipal projects related to water supply, irrigation, sanitation, pipelines, transmission lines, roadway widening, and wind and solar power development. Survey  special-status wildlife species pre-surveys  and construction monitoring 
 
 ## Possible stakeholders
 
@@ -67,7 +86,7 @@ The second phase would lead to the ultimate aim of the venture, accumulate data 
 
 ## Florida Department of Health
 
-[Florida HEalth Environmental Laboratories](http://www.floridahealth.gov/licensing-and-regulation/environmental-laboratories/index.html)
+[Florida Health Environmental Laboratories](http://www.floridahealth.gov/licensing-and-regulation/environmental-laboratories/index.html)
 
 ## EPA
 
@@ -93,26 +112,9 @@ Treated water should be tested for acute (lethal) toxicity. Bioassays should be 
 ### Construction biomonitoring
 * [Tierra Data](https://www.tierradata.com/construction-biomonitoring.html)
 * [Goldashich Environmental Consulting](http://goldasichenvironmental.com/s-environmental-consulting.html) / [Goldashich Environmental Other Services](http://goldasichenvironmental.com/s-additional-services.html)
-> Endangered species identification. Goldasich Environmental has conducted surveys for federal and state threatened and endangered species for federal, state, and municipal governments, as well as for clients in the private sector throughout the US. Our services include identification and mapping of protected species habitat, protected species presence/absence surveys, and complete biological inventories of vertebrates and some invertebrate groups. Through our commitment to scientifically sound protocols and report writing, our personnel have gained the respect of the scientific community and regulatory agencies involved in the protection of rare wildlife. Goldasich Environmental has the state and federal permits authorizing the collection of all Threatened and Endangered mussel species throughout the Southeastern US.
 
->At Goldasich Environmental, we hold specific collection permits and can quickly obtain collection permits to move your project forward. We have experience in completing full-spectrum habitat assessments and species-specific surveys for numerous state and federally endangered and threatened species. The purpose of the U.S. Endangered Species Act (Act), passed by Congress in 1973, is to prevent the extinction of native and foreign animals and plants. The Endangered Species Act is under the administration of two federal agencies. The National Oceanic and Atmospheric Administration (NOAA), including the National Marine Fisheries Service (NMFS), are responsible for all endangered and threatened marine species. The United States Fish and Wildlife Service (USFWS) are responsible for freshwater fish and all other species. With some exceptions, the Act prohibits activities affecting these protected species unless authorized by a permit from the FWS or NMFS.
 
-The activities authorized by permits differ depending whether the species is listed as endangered or threatened. An "endangered species" is defined as any animal or plant that is in danger of extinction. A "threatened species" is defined as any animal or plant that is likely to become endangered in the near future.
 
-For endangered species, permits may be issued for scientific research, enhancement of propagation, survival of the species, conservation education, and education regarding unintentional destruction that is incidental to an otherwise lawful activity. For threatened species, permits also may be issued for zoological, horticultural, or botanical exhibition; educational use; and special purposes consistent with the Act.
-
-[Fisheries management](http://goldasichenvironmental.com/sas-fisheries-management.html)
-[Estuarine and Marine Habitat Assesment] (http://goldasichenvironmental.com/sas-estuarine-and-marine-habitat-assessments.html)
-Community composition
-Invasive species
-Water Quality
-Marine Benthic Surveys. Benthic surveys are necessary to identify the abundance and diversity of important or rare species in the receiving environment.
-National Environmental Policy Act (NEPA). The National Environmental Policy Act (NEPA) was enacted to: declare a national policy which will encourage productive and enjoyable harmony between man and his environment; to promote efforts which will prevent or eliminate damage to the environment and biosphere and stimulate the health and welfare of man; to enrich the understanding of the ecological systems and natural resources important to the Nation; and to establish a Council on Environmental Quality.
-Conservation and management for sustainable fisheries and aquaculture, marine mammals, endangered species, and their habitats.
-Protected resources surveys. Species diversity and ecosystem health are critical to the natural legacy we leave for future generations. Occasionally species extinction may be a natural occurrence, yet extinctions are now occurring at an unprecedented rate as a result of habitat loss, presence of invasive species, and other anthropogenic influences. NOAA is responsible for the conservation and recovery of protected species and their habitats. Such species are critical to the sustainability and health of marine ecosystems and the coastal communities that depend on them. Healthy protected species populations directly promote coastal resilience, and our work to create healthy ecosystems leads to a healthy economy that supports resilient communities. Goldasich Environmental has created several programs and works with the NOAA to use an eco-system based approach to protect and manage these important species.
-Water pollution.
-Water quality surveys.
-Biological Construction Monitoring. Careful biological construction monitoring is a critical component of any construction project where sensitive resources are present. WRA has conducted biological monitoring for residential, commercial, and industrial sites as well as in support of municipal projects related to water supply, irrigation, sanitation, pipelines, transmission lines, roadway widening, and wind and solar power development. Survey  special-status wildlife species pre-surveys  and construction monitoring 
 
 –  Construction Biomonitoring
 
@@ -214,13 +216,10 @@ The technology data-analysis company CB Insights in New York City reviews post-m
   * Yeast and Mold Count(Plating / various rapids / osmophilic)
 
 * Pharma
-  * USP Microbial Enumeration Tests <61>
+  * USP Microbial Enumeration Tests
   * - Aerobic Plate Count
   * - Total Yeast and Mold Count
-  * - Preparatory (Suitability) testing
-  *  
-
-  * USP Microbial Limits test <62>
+  * USP Microbial Limits test
   * - Salmonella sp
   * - Bile-Tolerant Gram-Negative Bacteria (Enterobacteriaceae)
   * - Pseudomonas sp
@@ -230,31 +229,14 @@ The technology data-analysis company CB Insights in New York City reviews post-m
   * - Clostridia sp.
   * - C. albicans
   * - Other objectionable organisms
-
-  * USP Antimicrobial Effectiveness test <51>
-  * - Standard 5 USP suggested challenge organisms
-  * - Additional organisms upon request, Client supplied or from a Culture Collection (ATCC)
-
   * Water testing
   * - Total Aerobic Plate Count (Direct Count)
   * - Total Aerobic Plate Count (Membrane Filtration)
   * - Coliform - 10 tube MPN
   * - Coliform - membrane filtration
   * - Trending reports and analysis
-
   * Environmental Monitoring
-  * - Monitoring of environmentally controlled areas by Deibel Associates
-  * - Sampling performed by Deibel Associates
-  * - Sampling performed by client
-  * - Trending reports and analysis
-
   * Microbiological characterization / Identification
-  * - Microscopic Examination (Gram Stain, Spore Stain, etc.)
-  * - API Biochemical characterization
-  * - Phenotypical Differentiation
-  * Consultation services
-  * - Environmental monitoring
-  * - Cleaning Validations
 
 * Water microbiology
   * Coliform 
@@ -263,53 +245,18 @@ The technology data-analysis company CB Insights in New York City reviews post-m
   * Heterotrophic Plate Count
   * Enterococci in Water
 
-
-Air Quality Testing
-Allergen Testing
-Analytical Testing
-Antimicrobial Testing
-Bacteria Testing
-Bioburden Testing
-Biofilm Testing
-Contaminant Identification
-Cosmetic Testing
-Disinfectant Testing
-Endotoxin Testing
-Environmental Testing
-Expert Witness Testimony
-Food Adulteration
-Food Testing
-Kill Time Study
-Kirby Bauer
-Litigation Support
-Marketing Claim Support
-Metalworking Fluids
-Method Development
-Microbial Identification
-Microbial Limit Test
-Microbial Induced Corrosion Testing
-Minimum Inhibitory Concentration (MIC)
-Mold Testing
-Pathogen Detection
-Personal Care Products
-Pharmaceutical Testing
-Plastics & Composites
-Product Efficacy
-Research Microbiology
-Specialized Testing
-Stability Testing
-Sterility Testing
-Textiles & Fabrics
-Virus Testing
-Water Testing
-Zone of Inhibition
-Pollen
-Algae
+* Bacteria Testing
+* Contaminant Identification
+* Microbial Identification
+* Mold Testing
+* Pathogen Detection
+* Pollen
+* Algae
 
 
-![alt text](https://github.com/fonamental/notebook/blob/master/img/aylagas01.png "Metabarcoding vs Traditional Biomonitoring Costs")
-![alt text](https://github.com/fonamental/notebook/blob/master/img/bohmann01.png "Barcoding strategies")
+
+
 ![alt text](https://github.com/fonamental/notebook/blob/master/img/cordier01.png "Metabarcoding and Machine Learnig 01")
 ![alt text](https://github.com/fonamental/notebook/blob/master/img/cordier02.png "Metabarcoding and Machine Learnig 02")
-![alt text](https://github.com/fonamental/notebook/blob/master/img/deiner01.png "Watersheds")
-![alt text](https://github.com/fonamental/notebook/blob/master/img/pawloski01.png "Metabarcoding pipeline")
+
+
