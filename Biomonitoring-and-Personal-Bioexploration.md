@@ -1,42 +1,46 @@
-The idea would be to offer two kinds of products:
+The idea would be to offer two kinds of products in the first phase:
 
-1. Personal bioexploration kits to explore different environments from your gut to your pool, your food or your backyard
-2. Institutional biomonitoring, like diatom index, tracking toxic species like Karenia, tracking invasive species, tacking pathogens, or blind exploratory biomonitoring. This second option can be also offered at a personal or SME level.
+1. Institutional biomonitoring, like diatom index, tracking toxic species like cyanobacteria (green blue algal blooms) or Karenia brevis (red tides), tracking invasive species, tracking pathogens, or blind exploratory biomonitoring. This second option can be also offered at a personal or SME level.
+2. Personal biomonitoring and bioexploration kits to analyze/explore different environments from your gut to your pool, your food or your backyard.
 
-The final aim though is to accumulate data that will allow us to inform about the correlation of certain organisms with certain conditions providing useful information for companies and governments.
+The second phase would lead to the ultimate aim of the venture, accumulate data that will allow us to inform about the correlation of certain organisms with certain conditions providing useful information for companies and governments.
 
 ## Possible stakeholders
 
 * Federal Government.
 * Estate Governments.
-* Local Governments. In Florida, maybe elsewhere too, the estate funds local governments to carry on biomonitoring and environmental impact studies.
+* Local Governments. 
+> In Florida, maybe elsewhere too, the estate funds local governments to carry on biomonitoring and environmental impact studies.
 * Hospitals.
 * Developers.
 * Manufacturers.
-* Individuals. If your water supply is provided by a private well, you should have your water tested for bacteria annually. If you are experiencing gastrointestinal illness, microbiological analysis of your drinking water is recommended. http://alachua.floridahealth.gov/programs-and-services/environmental-health/drinking-water/microbiology-water-lab.html
+* Individuals. 
+> If your water supply is provided by a private well, you should have your water tested for bacteria annually. If you are experiencing gastrointestinal illness, microbiological analysis of your drinking water is recommended. http://alachua.floridahealth.gov/programs-and-services/environmental-health/drinking-water/microbiology-water-lab.html
 
 
 ## Florida Department of Environmental Protection
 
 ### [Division of Environmental Assement and Restoration](https://floridadep.gov/dear)
 
-* [Florida DEP Laboratory](https://floridadep.gov/DEAR/Florida-DEP-Laboratory)
-* [Bioassessment of Florida's Aquatic Ecosystems](https://floridadep.gov/dear/bioassessment/content/what-bioassessment)
-* [BioAssement methods](https://floridadep.gov/dear/bioassessment/content/bioassessment-methods)
-* [Bioassessment Links](https://floridadep.gov/dear/bioassessment/content/bioassessment-links)
-* [Analytical Method Source](https://floridadep.gov/dear/quality-assurance/content/analytical-method-source)
+* [Bioassessment Program Content](https://floridadep.gov/program-content/DEAR/Bioassessment)
+  * [Bioassessment of Florida's Aquatic Ecosystems](https://floridadep.gov/dear/bioassessment/content/what-bioassessment)
+  * [BioAssement methods](https://floridadep.gov/dear/bioassessment/content/bioassessment-methods)
+  * [Bioassessment Links](https://floridadep.gov/dear/bioassessment/content/bioassessment-links)
 * [Quality Assurance](https://floridadep.gov/dear/quality-assurance) 
+  * [Analytical Method Source](https://floridadep.gov/dear/quality-assurance/content/analytical-method-source)
 * [Algal Bloom Monitoring and Response Content](https://floridadep.gov/program-content/DEAR/Algal-Bloom)
 * [Watershed monitoring section](https://floridadep.gov/dear/watershed-monitoring-section)
 * [Water quality assessment](https://floridadep.gov/dear/water-quality-assessment)
-* [Bioassessment Program Content](https://floridadep.gov/program-content/DEAR/Bioassessment)
+* [Florida DEP Laboratory](https://floridadep.gov/DEAR/Florida-DEP-Laboratory)
+
 
 ### [Division of Water Resource Management](https://floridadep.gov/Water)
 
-* [Mining and mitigation technical-support](https://floridadep.gov/water/engineering-hydrology-geology/content/mining-and-mitigation-technical-support)
-* [Coastal engineering and geology group](https://floridadep.gov/water/engineering-hydrology-geology/content/coastal-engineering-and-geology-group)
-* [Florida dam safety program](https://floridadep.gov/water/engineering-hydrology-geology/content/florida-dam-safety-program)
-* [Stormwater support](https://floridadep.gov/water/engineering-hydrology-geology/content/stormwater-support)
+* Engineering Hydrology Geology
+  * [Mining and mitigation technical-support](https://floridadep.gov/water/engineering-hydrology-geology/content/mining-and-mitigation-technical-support)
+  * [Coastal engineering and geology group](https://floridadep.gov/water/engineering-hydrology-geology/content/coastal-engineering-and-geology-group)
+  * [Florida dam safety program](https://floridadep.gov/water/engineering-hydrology-geology/content/florida-dam-safety-program)
+  * [Stormwater support](https://floridadep.gov/water/engineering-hydrology-geology/content/stormwater-support)
 * [Beaches](https://floridadep.gov/water/beaches)
 
 ### [Division of Waste Management](https://floridadep.gov/waste)
