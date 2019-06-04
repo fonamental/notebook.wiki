@@ -5,6 +5,22 @@ The idea would be to offer two kinds of products in the first phase:
 
 The second phase would lead to the ultimate aim of the venture, accumulate data that will allow us to inform about the correlation of certain organisms with certain conditions providing useful information for companies and governments.
 
+## Possible uses
+* Microbial monitoring(species detection, presence/absence and putative quantification)
+  * Freshwater (Including snow or ice)
+  * Seawater
+  * Soil
+  * Air
+  * Animals
+  * Plants
+  * Built environments
+* Animal and plants monitoring (species detection and invasive-species detection, presence/absence and putative quantification). 
+  * Freshwater (Including snow or ice)
+  * Seawater
+  * Soil
+  * Air
+  * Animal products (blood meal, faeces, honey) 
+
 ## Possible stakeholders
 
 * Federal Government.
