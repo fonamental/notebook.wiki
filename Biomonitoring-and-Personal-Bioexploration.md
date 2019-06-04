@@ -77,6 +77,36 @@ Treated water should be tested for acute (lethal) toxicity. Bioassays should be 
 ### Construction biomonitoring
 * [Tierra Data](https://www.tierradata.com/construction-biomonitoring.html)
 * [Goldashich Environmental Consulting](http://goldasichenvironmental.com/s-environmental-consulting.html) / [Goldashich Environmental Other Services](http://goldasichenvironmental.com/s-additional-services.html)
+> Endangered species identification. Goldasich Environmental has conducted surveys for federal and state threatened and endangered species for federal, state, and municipal governments, as well as for clients in the private sector throughout the US. Our services include identification and mapping of protected species habitat, protected species presence/absence surveys, and complete biological inventories of vertebrates and some invertebrate groups. Through our commitment to scientifically sound protocols and report writing, our personnel have gained the respect of the scientific community and regulatory agencies involved in the protection of rare wildlife. Goldasich Environmental has the state and federal permits authorizing the collection of all Threatened and Endangered mussel species throughout the Southeastern US.
+
+>At Goldasich Environmental, we hold specific collection permits and can quickly obtain collection permits to move your project forward. We have experience in completing full-spectrum habitat assessments and species-specific surveys for numerous state and federally endangered and threatened species. The purpose of the U.S. Endangered Species Act (Act), passed by Congress in 1973, is to prevent the extinction of native and foreign animals and plants. The Endangered Species Act is under the administration of two federal agencies. The National Oceanic and Atmospheric Administration (NOAA), including the National Marine Fisheries Service (NMFS), are responsible for all endangered and threatened marine species. The United States Fish and Wildlife Service (USFWS) are responsible for freshwater fish and all other species. With some exceptions, the Act prohibits activities affecting these protected species unless authorized by a permit from the FWS or NMFS.
+
+The activities authorized by permits differ depending whether the species is listed as endangered or threatened. An "endangered species" is defined as any animal or plant that is in danger of extinction. A "threatened species" is defined as any animal or plant that is likely to become endangered in the near future.
+
+For endangered species, permits may be issued for scientific research, enhancement of propagation, survival of the species, conservation education, and education regarding unintentional destruction that is incidental to an otherwise lawful activity. For threatened species, permits also may be issued for zoological, horticultural, or botanical exhibition; educational use; and special purposes consistent with the Act.
+
+[Fisheries management](http://goldasichenvironmental.com/sas-fisheries-management.html)
+[Estuarine and Marine Habitat Assesment] (http://goldasichenvironmental.com/sas-estuarine-and-marine-habitat-assessments.html)
+Community composition
+Invasive species
+Water Quality
+Marine Benthic Surveys. Benthic surveys are necessary to identify the abundance and diversity of important or rare species in the receiving environment.
+National Environmental Policy Act (NEPA). The National Environmental Policy Act (NEPA) was enacted to: declare a national policy which will encourage productive and enjoyable harmony between man and his environment; to promote efforts which will prevent or eliminate damage to the environment and biosphere and stimulate the health and welfare of man; to enrich the understanding of the ecological systems and natural resources important to the Nation; and to establish a Council on Environmental Quality.
+Conservation and management for sustainable fisheries and aquaculture, marine mammals, endangered species, and their habitats.
+Protected resources surveys. Species diversity and ecosystem health are critical to the natural legacy we leave for future generations. Occasionally species extinction may be a natural occurrence, yet extinctions are now occurring at an unprecedented rate as a result of habitat loss, presence of invasive species, and other anthropogenic influences. NOAA is responsible for the conservation and recovery of protected species and their habitats. Such species are critical to the sustainability and health of marine ecosystems and the coastal communities that depend on them. Healthy protected species populations directly promote coastal resilience, and our work to create healthy ecosystems leads to a healthy economy that supports resilient communities. Goldasich Environmental has created several programs and works with the NOAA to use an eco-system based approach to protect and manage these important species.
+Water pollution.
+Water quality surveys.
+Biological Construction Monitoring. Careful biological construction monitoring is a critical component of any construction project where sensitive resources are present. WRA has conducted biological monitoring for residential, commercial, and industrial sites as well as in support of municipal projects related to water supply, irrigation, sanitation, pipelines, transmission lines, roadway widening, and wind and solar power development. Survey  special-status wildlife species pre-surveys  and construction monitoring 
+
+–  Construction Biomonitoring
+
+–  Special Status Species Surveys
+
+–  Long-term Ecological Monitoring
+
+As NEPA is our basic national charter for protection of the environment, Goldasich Environmental provides the means to help our clients carry out the policy correctly. Our ultimate goal is to foster excellent action that protects, restores, and enhances our environment.
+
+We will always insure that our clients are in full compliance with all aspects of the Endangered Species Act (ESA)
 * [WRA](https://wra-ca.com/services/biology-consulting/biological-construction-monitoring/)
 
 ### Microbioloy testing
