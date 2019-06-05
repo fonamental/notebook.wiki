@@ -26,7 +26,8 @@ The idea would be to offer two kinds of products in the first phase:
 The second phase would lead to the ultimate aim of the venture, accumulate data that will allow us to inform about the correlation of certain organisms with certain conditions providing useful information for companies and governments.
 
 ## Possible uses
-### Microbial monitoring. Species detection, presence/absence and putative quantification.
+### Microbial monitoring. 
+Species detection, presence/absence and putative quantification.
 * Environmental Microbiology 
   * Freshwater (Including snow or ice)
   * Seawater
@@ -41,66 +42,42 @@ The second phase would lead to the ultimate aim of the venture, accumulate data 
 * Pharma and Cosmetics Microbiology
 * Industrial Microbiology
 * Water Microbiology (Drinking and public use water)
->Current microbiological monitoring tests that can be substituted by metabarcoding approaches:
-* Aerobic Plate Count
-* Algae
-* Anaerobic Plate Count
-* Bacillus cereus
-* Bacterial Identification
-* Bile-Tolerant Gram-Negative Bacteria (Enterobacteriaceae)
-* C. albicans
-* Campylobacter (Plating / rapids)
-* Clostridia sp.
-* Clostridium perfringens count
-* Coliform 
-* Coliform counts (VRBA / MPN / membrane filter /petrifilm)
-* Contaminant Identification
-* E.coli
-* E.coli 0157:H7 Confirmation
-* E.coli Counts(VRBA MUG / MPN /membrane filter / petrifilm)
-* E.coli verotoxins
-* Enterobacteriaceae Count
-* Enterococci Count(Plating / membrane filter)
-* Enterococci in Water
-* Escherichia coli 
-* Fecal Coliform 
-* Food Poisoning Screens
-* Fungi (yeasts and molds)
-* Gram Stains
-* Heterotrophic Plate Count
-* Iron Bacteria
-* Lactic Acid Bacteria Count(Plating / probiotic / Heterofermentative/ MPN)
-* Legionella
-* Legionella
-* Listeria serotyping
-* Listeria spp.(FDA-BAM / USDA-FSIS / ELISA / PCR, MPN)
-* membrane filtration
-* Microbial Identification
-* Microbiological characterization / Identification
-* Microscopic evaluation
-* Mold identification (species)
-* Mold Testing
-* Mycotoxins
-* Opportunistic pathogens
-* Other objectionable organisms
-* Pathogen Detection
-* Pollen
-* Preparatory (Suitability) testing
-* Probiotic counts
-* Propionibacteria
-* Pseudomonas Count (Plating / membrane filter)
-* Pseudomonas sp
-* Psychrotrophic Count
-* Salmonella serotyping
-* Salmonella sp
-* Shigella
-* Spores(Aerobic / anaerobic / flat sour /sulfide spoilage / rope / thermophiles)
-* Staphylococcus aureus(Coagulase positive / USP /thermonuclease / heat stable)
-* Thermophilic Count
-* Vibrio
-* Water testing
-* Yeast and Mold Count
-* Yeast identification (species)
+> Current microbiological monitoring tests that can be substituted by metabarcoding approaches:
+> * Aerobic Plate Count
+> * Algae Identification
+> * Anaerobic Plate Count
+> * Bacillus ID & Counts
+> * Candida albicans
+> * Campylobacter ID & Counts
+> * Clostridia ID & Counts
+> * Coliform ID & Counts
+> * Contaminant ID
+> * Enterobacteriaceae Counts
+> * Enterococci Counts
+> * Escherichia coli ID & Counts
+> * Escherichia coli 0157:H7 Confirmation
+> * Fecal Coliform 
+> * Fungi (yeasts and molds) ID & Counts
+> * Heterotrophic Plate Count
+> * Iron Bacteria
+> * Lactic Acid Bacteria Count
+> * Legionella spp. ID & Counts
+> * Listeria spp. ID & Counts
+> * Microbial Identification
+> * Opportunistic pathogens
+> * Parasites ID & Counts
+> * Pathogen Detection
+> * Pollen
+> * Probiotic counts
+> * Propionibacteria
+> * Pseudomonas spp. ID & Counts
+> * Psychrotrophic Count
+> * Salmonella sp
+> * Shigella
+> * Spores(Aerobic / anaerobic / flat sour /sulfide spoilage / rope / thermophiles)
+> * Staphylococcus aureus ID & Counts
+> * Thermophilic Count
+> * Vibrio spp. ID & Counts
 ### Animal and plants monitoring (species detection and invasive-species detection, presence/absence and putative quantification).
   * Freshwater (Including snow or ice)![alt text](https://github.com/fonamental/notebook/blob/master/img/deiner01.png "Watersheds")
   * Seawater
