@@ -1,8 +1,16 @@
-## Introduction to barcoding and metabarcoding
+# Introduction
+
+## Barcoding
+
+![alt text](https://github.com/fonamental/notebook/blob/master/img/barcoding.png "Barcoding concept")
 
 ## The metabarcoding pipeline
 
 ![alt text](https://github.com/fonamental/notebook/blob/master/img/pawloski01.png "Metabarcoding pipeline")
+
+## Reference databases
+
+![alt text](https://github.com/fonamental/notebook/blob/master/img/referencedb.png "Reference Databases")
 
 ## Barcoding strategies
 
