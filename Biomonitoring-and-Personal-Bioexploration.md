@@ -91,10 +91,11 @@ Species detection, presence/absence and putative quantification.
   * Invasive species
   * Water Quality (Pollution, Quality Surveys)
   * Marine Benthic Surveys. Benthic surveys are necessary to identify the abundance and diversity of important or rare species in the receiving environment.
- * Conservation and management for sustainable fisheries and aquaculture, marine mammals, endangered species, and their habitats.
- * Construction Biomonitoring. Careful biological construction monitoring is a critical component of any construction project where sensitive resources are present. WRA has conducted biological monitoring for residential, commercial, and industrial sites as well as in support of municipal projects related to water supply, irrigation, sanitation, pipelines, transmission lines, roadway widening, and wind and solar power development. Survey  special-status wildlife species pre-surveys  and construction monitoring
- * Long-term Ecological Monitoring
+  * Conservation and management for sustainable fisheries and aquaculture, marine mammals, endangered species, and their habitats.
+  * Construction Biomonitoring. Careful biological construction monitoring is a critical component of any construction project where sensitive resources are present. WRA has conducted biological monitoring for residential, commercial, and industrial sites as well as in support of municipal projects related to water supply, irrigation, sanitation, pipelines, transmission lines, roadway widening, and wind and solar power development. Survey  special-status wildlife species pre-surveys  and construction monitoring
+  * Long-term Ecological Monitoring
 > The purpose of the U.S. Endangered Species Act (Act), passed by Congress in 1973, is to prevent the extinction of native and foreign animals and plants. The Endangered Species Act is under the administration of two federal agencies. The National Oceanic and Atmospheric Administration (NOAA), including the National Marine Fisheries Service (NMFS), are responsible for all endangered and threatened marine species. The United States Fish and Wildlife Service (USFWS) is responsible for freshwater fish and all other species. With some exceptions, the Act prohibits activities affecting these protected species unless authorized by a permit from the FWS or NMFS. The activities authorized by permits differ depending on whether the species is listed as endangered or threatened. An "endangered species" is defined as any animal or plant that is in danger of extinction. A "threatened species" is defined as any animal or plant that is likely to become endangered in the near future.
+
 > National Environmental Policy Act (NEPA). The National Environmental Policy Act (NEPA) was enacted to: declare a national policy which will encourage productive and enjoyable harmony between man and his environment; to promote efforts which will prevent or eliminate damage to the environment and biosphere and stimulate the health and welfare of man; to enrich the understanding of the ecological systems and natural resources important to the Nation; and to establish a Council on Environmental Quality.
 
 ## Possible stakeholders
@@ -152,8 +153,8 @@ We will assume we are processing 96 samples each time, using 96 well plates (we 
 ### Computing
 * Local server
 * IaaS
-  *[Amazon Web Services](https://aws.amazon.com/)
-  *[Google Cloud[(https://cloud.google.com/compute/)
+  * [Amazon Web Services](https://aws.amazon.com/)
+  * [Google Cloud](https://cloud.google.com/compute/)
 
 
 ## Biomonitoring and Bioexploration Companies
