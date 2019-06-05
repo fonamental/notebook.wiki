@@ -112,7 +112,7 @@ Species detection, presence/absence and putative quantification.
 
 ## Approximate cost per sample
 
-We will assume we are processing 96 samples each time, using 96 well plates (we can scale up to 364 and reduce costs). ^ of the wells are going to be used for controls and the rest (90) for sample processing.
+We will assume we are processing 96 samples each time, using 96 well plates (we can scale up to 364 and reduce costs). 6 of the wells are going to be used for controls and the rest (90) for sample processing.
 
 ### DNA extraction:
 
@@ -146,9 +146,9 @@ We will assume we are processing 96 samples each time, using 96 well plates (we 
 ## Main equipment
 
 ### Automation
-![alt text](https://github.com/fonamental/notebook/blob/master/img/pawloski01.png "Metabarcoding pipeline")
+![alt text](https://github.com/fonamental/notebook/blob/master/img/opentronsot2.jpg "Opentrons OT 2")
 ### Sequencing
-![alt text](https://github.com/fonamental/notebook/blob/master/img/pawloski01.png "Metabarcoding pipeline")
+![alt text](https://github.com/fonamental/notebook/blob/master/img/illuminamiseq.png "Illumina MiSeq")
 ### Computing
 * Local server
 * IaaS
