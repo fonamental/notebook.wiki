@@ -153,7 +153,7 @@ We will assume we are processing 96 samples each time, using 96 well plates (we 
 *[Bio-Rad C1000](http://www.bio-rad.com/en-us/product/c1000-touch-thermal-cycler) Aprox $9,000
 ![alt text](https://github.com/fonamental/notebook/blob/master/img/bioradc1000.jpg "Bio-Rad C1000")
 ### DNA Sequencing
-*[Illumin MISeq])https://www.illumina.com/systems/sequencing-platforms/miseq.html) Aprox $100,000
+*[Illumin MISeq](https://www.illumina.com/systems/sequencing-platforms/miseq.html) Aprox $100,000
 ![alt text](https://github.com/fonamental/notebook/blob/master/img/illuminamiseq.png "Illumina MiSeq")
 ### Computing
 * Local server
