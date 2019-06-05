@@ -23,7 +23,7 @@ The idea would be to offer two kinds of products in the first phase:
 1. Institutional biomonitoring, like diatom index, tracking toxic species like cyanobacteria (green-blue algal blooms) or _Karenia brevis_ (red tides), tracking invasive species, tracking pathogens, or blind exploratory biomonitoring. This second option can be also offered at a personal or SME level.
 2. Personal biomonitoring and bioexploration kits to analyze/explore different environments from your gut to your pool, your food or your backyard.
 
-The second phase would lead to the ultimate aim of the venture, accumulate data that will allow us to inform about the correlation of certain organisms with certain conditions providing useful information for companies and governments.
+The second phase would lead to the ultimate aim of the venture, accumulate data that will allow us to inform about the correlation of certain organisms with certain conditions providing useful information for companies and governments. The service can be offered as a PaaS or as SaaS.
 
 ## Possible uses
 ### Microbial monitoring. 
@@ -102,13 +102,88 @@ Species detection, presence/absence and putative quantification.
 * Federal Government.
 * Estate Governments.
 * Local Governments. 
-> ### *
-In Florida, maybe elsewhere too, the estate funds local governments to carry on biomonitoring and environmental impact studies.
+> In Florida, maybe elsewhere too, the estate funds local governments to carry on biomonitoring and environmental impact studies.
 * Hospitals.
 * Developers.
 * Manufacturers.
 * Individuals. 
 > If your water supply is provided by a private well, you should have your water tested for bacteria annually. If you are experiencing gastrointestinal illness, microbiological analysis of your drinking water is recommended. http://alachua.floridahealth.gov/programs-and-services/environmental-health/drinking-water/microbiology-water-lab.html
+
+
+## Approximate cost per sample
+
+We will assume we are processing 96 samples each time, using 96 well plates (we can scale up to 364 and reduce costs). ^ of the wells are going to be used for controls and the rest (90) for sample processing.
+
+### DNA extraction:
+
+* $550 in reagents/consumables.
+* $150 in labour (5 h – includes plate loading)*
+
+### PCR amplification (duplicate 25 µL reactions):
+
+* $160 in reagents/consumables.
+* $30 in labour (1 h)*
+
+### Gel electrophoresis:
+
+* $20 in reagents/consumables.
+* $30 in labour (1 h)*
+
+### Amplicon normalization/pooling:
+
+* $115 in reagents/consumables.
+* $30 in labour (1 h)*
+
+### Illumina MiSeq:
+
+* $500 in reagents/consumables (assuming 1/3rd of a 2x250bp run)
+* $30 in labour (1 h)*
+
+*Can be reduced through automatization
+
+### Total $1615. Per sample ~$18
+
+## Main equipment
+
+### Automation
+![alt text](https://github.com/fonamental/notebook/blob/master/img/pawloski01.png "Metabarcoding pipeline")
+### Sequencing
+![alt text](https://github.com/fonamental/notebook/blob/master/img/pawloski01.png "Metabarcoding pipeline")
+### Computing
+* Local server
+* IaaS
+  *[Amazon Web Services](https://aws.amazon.com/)
+  *[Google Cloud[(https://cloud.google.com/compute/)
+
+
+## Biomonitoring and Bioexploration Companies
+
+### Envionmental and Construction biomonitoring
+* [Tierra Data](https://www.tierradata.com/construction-biomonitoring.html)
+* [Goldashich Environmental Consulting](http://goldasichenvironmental.com/s-environmental-consulting.html) / [Goldashich Environmental Other Services](http://goldasichenvironmental.com/s-additional-services.html)
+* [WRA](https://wra-ca.com/services/biology-consulting/biological-construction-monitoring/)
+
+### Microbiological biomonitoring
+* [Eurofins](https://www.eurofins.com/) / [Testamerica](https://www.testamericainc.com/) / [EMLab P&K](https://www.emlab.com/)
+* [accugenlabs](http://www.accugenlabs.com/)
+* [Deibel Laboratories](https://www.deibellabs.com/)
+* [Florida Spectrum](http://www.flenviro.com/fsestemp7.html)
+* [EMLS](https://www.emsl.com/Default.aspx)
+* [Alliance Analytical Lab](http://aatestlabs.com/florida-product-testing-lab.php)
+* [Kappa Labs](http://www.kappalabs.com/)
+* [LA Testing](https://www.latesting.com/)
+* [Lucidean](https://www.lucideon.com/testing-characterization/microbiology-testing)
+* [Ground Water Science](https://groundwaterscience.com/resources/tech-article-library/96-primer-on-microbial-problems-in-water-wells.html)
+* [ASHE](http://www.ashe.org/compliance/ec_02_05_01/01/microbiological.shtml)
+* [ID-GENE](http://id-gene.com/)
+
+### Personal bioexploration
+* [uBiome](https://ubiome.com/)
+* [23andMe](https://www.23andme.com)
+* [Helix](https://www.helix.com/)
+* [Ancestry](https://www.ancestry.com/)
+* [Animal Biome](https://www.animalbiome.com/)
+* [Phylagen](https://phylagen.com/)
 
 
 ## Florida Department of Environmental Protection
@@ -164,68 +239,6 @@ Treated water should be tested for acute (lethal) toxicity. Bioassays should be 
 * Fin Fish; fathead minnow, _Pimephales promelas_ or rainbow trout, _Oncorhynchus mykiss_.
 * Water fleas; _Ceriodaphnia dubia_, _Daphnia pulex_, or _Daphnia magna_
 * All toxicity tests should meet quality assurance criteria and test conditions in the most recent version of the EPA test method (EPA-821-R-02-012). Bioassays should be performed on the first five batches and on every tenth batch thereafter or as otherwise approved by the State. Failure to meet the performance standard should be immediately reported to the State.
-
-## Approximate cost per sample
-
-We will assume we are processing 96 samples each time, using 96 well plates (we can scale up to 364 and reduce costs). ^ of the wells are going to be used for controls and the rest (90) for sample processing.
-
-### DNA extraction:
-
-* $550 in reagents/consumables.
-* $150 in labour (5 h – includes plate loading)*
-
-### PCR amplification (duplicate 25 µL reactions):
-
-* $160 in reagents/consumables.
-* $30 in labour (1 h)*
-
-### Gel electrophoresis:
-
-* $20 in reagents/consumables.
-* $30 in labour (1 h)*
-
-### Amplicon normalization/pooling:
-
-* $115 in reagents/consumables.
-* $30 in labour (1 h)*
-
-### Illumina MiSeq:
-
-* $500 in reagents/consumables (assuming 1/3rd of a 2x250bp run)
-* $30 in labour (1 h)*
-
-*Can be reduced trhough automtization
-
-### Total $1615. Per sample ~$18
-
-## Biomonitoring and Bioexploration Companies
-
-### Envionmental and Construction biomonitoring
-* [Tierra Data](https://www.tierradata.com/construction-biomonitoring.html)
-* [Goldashich Environmental Consulting](http://goldasichenvironmental.com/s-environmental-consulting.html) / [Goldashich Environmental Other Services](http://goldasichenvironmental.com/s-additional-services.html)
-* [WRA](https://wra-ca.com/services/biology-consulting/biological-construction-monitoring/)
-
-### Microbiological biomonitoring
-* [Eurofins](https://www.eurofins.com/) / [Testamerica](https://www.testamericainc.com/) / [EMLab P&K](https://www.emlab.com/)
-* [accugenlabs](http://www.accugenlabs.com/)
-* [Deibel Laboratories](https://www.deibellabs.com/)
-* [Florida Spectrum](http://www.flenviro.com/fsestemp7.html)
-* [EMLS](https://www.emsl.com/Default.aspx)
-* [Alliance Analytical Lab](http://aatestlabs.com/florida-product-testing-lab.php)
-* [Kappa Labs](http://www.kappalabs.com/)
-* [LA Testing](https://www.latesting.com/)
-* [Lucidean](https://www.lucideon.com/testing-characterization/microbiology-testing)
-* [Ground Water Science](https://groundwaterscience.com/resources/tech-article-library/96-primer-on-microbial-problems-in-water-wells.html)
-* [ASHE](http://www.ashe.org/compliance/ec_02_05_01/01/microbiological.shtml)
-* [ID-GENE](http://id-gene.com/)
-
-### Personal bioexploration
-* [uBiome](https://ubiome.com/)
-* [23andMe](https://www.23andme.com)
-* [Helix](https://www.helix.com/)
-* [Ancestry](https://www.ancestry.com/)
-* [Animal Biome](https://www.animalbiome.com/)
-* [Phylagen](https://phylagen.com/)
 
 ## WHY START-UPS FAIL
 The technology data-analysis company CB Insights in New York City reviews post-mortem reports by founders, investors and journalists. Here are the most common reasons that it cites for start-up failures:
