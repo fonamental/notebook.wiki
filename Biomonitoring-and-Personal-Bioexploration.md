@@ -26,134 +26,107 @@ The idea would be to offer two kinds of products in the first phase:
 The second phase would lead to the ultimate aim of the venture, accumulate data that will allow us to inform about the correlation of certain organisms with certain conditions providing useful information for companies and governments.
 
 ## Possible uses
-* Microbial monitoring(species detection, presence/absence and putative quantification)
+### Microbial monitoring. Species detection, presence/absence and putative quantification.
+* Environmental Microbiology 
   * Freshwater (Including snow or ice)
   * Seawater
   * Soil
   * Air
   * Animals
   * Plants
-  * Built environments
-* Hospitals
-  * Legionella
-  * Opportunistic pathogens
-  * Fungi (yeasts and molds)
-
+  * Built environments (Hospitals, Clean rooms, Intensive care rooms, Operating rooms, Factories)
+* Clinical Microbiology (Microbiome-like)
 * Food Microbiology
-  * Aerobic Plate Count
-  * Anaerobic Plate Count
-  * Aflatoxin
-  * Bacillus cereus
-  * Bacterial Identification
-  * Beta-Lactams (disk assay, or equivalent)
-  * Campylobacter (Plating / rapids)
-  * Clostridium botulinum toxin
-  * Clostridium perfringens count
-  * Clostridium perfringens toxin
-  * Coliform counts (VRBA / MPN / membrane filter /petrifilm)
-  * E.coli Counts(VRBA MUG / MPN /membrane filter / petrifilm)
-  * E.coli 0157:H7 Counts (plating)
-  * E.coli 0157:H7 Qualitative (ELISA / PCR)
-  * E.coli 0157:H7 Confirmation
-  * E.coli verotoxins
-  * Enterobacteriaceae Count
-  * Enterococci Count(Plating / membrane filter)
-  * Food Poisoning Screens
-  * Gram Stains
-  * Iron Bacteria
-  * Lactic Acid Bacteria Count(Plating / probiotic / Heterofermentative/ MPN)
-  * Legionella
-  * Listeria spp.(FDA-BAM / USDA-FSIS / ELISA / PCR, MPN)
-  * Listeria serotyping
-  * Microscopic evaluation
-  * Mold identification (species)
-  * Mycotoxins
-  * Probiotic counts
-  * Propionibacteria
-  * Pseudomonas Count (Plating / membrane filter)
-  * Psychrotrophic Count
-  * Salmonella spp.(FDA-BAM / USDA-FSIS / ELISA/ PCR / MPN)
-  * Salmonella serotyping
-  * Shigella
-  * Spores(Aerobic / anaerobic / flat sour /sulfide spoilage / rope / thermophiles)
-  * Staphylococcus aureus(Coagulase positive / USP /thermonuclease / heat stable)
-  * Staphylococcus toxins(Enterotoxin /toxins A, B, C1 ,C2 ,C3 ,D, E)
-  * Thermophilic Count
-  * Vibrio
-  * Yersinia spp.(Confirmation of pathgenicity)
-  * Yeast identification (species)
-  * Yeast and Mold Count(Plating / various rapids / osmophilic)
-
-* Pharma
-  * USP Microbial Enumeration Tests
-  * - Aerobic Plate Count
-  * - Total Yeast and Mold Count
-  * USP Microbial Limits test
-  * - Salmonella sp
-  * - Bile-Tolerant Gram-Negative Bacteria (Enterobacteriaceae)
-  * - Pseudomonas sp
-  * - E.coli
-  * - S. aureus
-  * - Preparatory (Suitability) testing
-  * - Clostridia sp.
-  * - C. albicans
-  * - Other objectionable organisms
-  * Water testing
-  * - Total Aerobic Plate Count (Direct Count)
-  * - Total Aerobic Plate Count (Membrane Filtration)
-  * - Coliform - 10 tube MPN
-  * - Coliform - membrane filtration
-  * - Trending reports and analysis
-  * Environmental Monitoring
-  * Microbiological characterization / Identification
-
-* Water microbiology
-  * Coliform 
-  * Fecal Coliform 
-  * Escherichia coli 
-  * Heterotrophic Plate Count
-  * Enterococci in Water
-
-* Bacteria Testing
+* Agriculture Microbiology
+* Pharma and Cosmetics Microbiology
+* Industrial Microbiology
+* Water Microbiology (Drinking and public use water)
+>Current microbiological monitoring tests that can be substituted by metabarcoding approaches:
+* Aerobic Plate Count
+* Algae
+* Anaerobic Plate Count
+* Bacillus cereus
+* Bacterial Identification
+* Bile-Tolerant Gram-Negative Bacteria (Enterobacteriaceae)
+* C. albicans
+* Campylobacter (Plating / rapids)
+* Clostridia sp.
+* Clostridium perfringens count
+* Coliform 
+* Coliform counts (VRBA / MPN / membrane filter /petrifilm)
 * Contaminant Identification
+* E.coli
+* E.coli 0157:H7 Confirmation
+* E.coli Counts(VRBA MUG / MPN /membrane filter / petrifilm)
+* E.coli verotoxins
+* Enterobacteriaceae Count
+* Enterococci Count(Plating / membrane filter)
+* Enterococci in Water
+* Escherichia coli 
+* Fecal Coliform 
+* Food Poisoning Screens
+* Fungi (yeasts and molds)
+* Gram Stains
+* Heterotrophic Plate Count
+* Iron Bacteria
+* Lactic Acid Bacteria Count(Plating / probiotic / Heterofermentative/ MPN)
+* Legionella
+* Legionella
+* Listeria serotyping
+* Listeria spp.(FDA-BAM / USDA-FSIS / ELISA / PCR, MPN)
+* membrane filtration
 * Microbial Identification
+* Microbiological characterization / Identification
+* Microscopic evaluation
+* Mold identification (species)
 * Mold Testing
+* Mycotoxins
+* Opportunistic pathogens
+* Other objectionable organisms
 * Pathogen Detection
 * Pollen
-* Algae
-
-* Animal and plants monitoring (species detection and invasive-species detection, presence/absence and putative quantification).
+* Preparatory (Suitability) testing
+* Probiotic counts
+* Propionibacteria
+* Pseudomonas Count (Plating / membrane filter)
+* Pseudomonas sp
+* Psychrotrophic Count
+* Salmonella serotyping
+* Salmonella sp
+* Shigella
+* Spores(Aerobic / anaerobic / flat sour /sulfide spoilage / rope / thermophiles)
+* Staphylococcus aureus(Coagulase positive / USP /thermonuclease / heat stable)
+* Thermophilic Count
+* Vibrio
+* Water testing
+* Yeast and Mold Count
+* Yeast identification (species)
+### Animal and plants monitoring (species detection and invasive-species detection, presence/absence and putative quantification).
   * Freshwater (Including snow or ice)![alt text](https://github.com/fonamental/notebook/blob/master/img/deiner01.png "Watersheds")
   * Seawater
   * Soil
   * Air
   * Animal products (blood meal, faeces, honey)
-  * Endangered species identification. Surveys for federal and state threatened and endangered species for federal, state, municipal governments, or clients in the private sector. Protected species presence/absence, and complete biological inventories of vertebrates / invertebrate groups. 
+  * Endangered and Special Status Species Identification. Surveys for federal and state threatened and endangered species for federal, state, municipal governments, or clients in the private sector. Protected species presence/absence, and complete biological inventories of vertebrates / invertebrate groups. 
+  * Fisheries management
+  * Estuarine and Marine Habitat Assesment
+  * Community composition
+  * Invasive species
+  * Water Quality (Pollution, Quality Surveys)
+  * Marine Benthic Surveys. Benthic surveys are necessary to identify the abundance and diversity of important or rare species in the receiving environment.
+ * Conservation and management for sustainable fisheries and aquaculture, marine mammals, endangered species, and their habitats.
+ * Construction Biomonitoring. Careful biological construction monitoring is a critical component of any construction project where sensitive resources are present. WRA has conducted biological monitoring for residential, commercial, and industrial sites as well as in support of municipal projects related to water supply, irrigation, sanitation, pipelines, transmission lines, roadway widening, and wind and solar power development. Survey  special-status wildlife species pre-surveys  and construction monitoring
+ * Long-term Ecological Monitoring
 > The purpose of the U.S. Endangered Species Act (Act), passed by Congress in 1973, is to prevent the extinction of native and foreign animals and plants. The Endangered Species Act is under the administration of two federal agencies. The National Oceanic and Atmospheric Administration (NOAA), including the National Marine Fisheries Service (NMFS), are responsible for all endangered and threatened marine species. The United States Fish and Wildlife Service (USFWS) is responsible for freshwater fish and all other species. With some exceptions, the Act prohibits activities affecting these protected species unless authorized by a permit from the FWS or NMFS. The activities authorized by permits differ depending on whether the species is listed as endangered or threatened. An "endangered species" is defined as any animal or plant that is in danger of extinction. A "threatened species" is defined as any animal or plant that is likely to become endangered in the near future.
-* Fisheries management
-* Estuarine and Marine Habitat Assesment
-* Community composition
-* Invasive species
-* Water Quality
-* Marine Benthic Surveys. Benthic surveys are necessary to identify the abundance and diversity of important or rare species in the receiving environment.
 > National Environmental Policy Act (NEPA). The National Environmental Policy Act (NEPA) was enacted to: declare a national policy which will encourage productive and enjoyable harmony between man and his environment; to promote efforts which will prevent or eliminate damage to the environment and biosphere and stimulate the health and welfare of man; to enrich the understanding of the ecological systems and natural resources important to the Nation; and to establish a Council on Environmental Quality.
-* Conservation and management for sustainable fisheries and aquaculture, marine mammals, endangered species, and their habitats.
-* Water pollution.
-* Water quality surveys.
-* Biological Construction Monitoring. Careful biological construction monitoring is a critical component of any construction project where sensitive resources are present. WRA has conducted biological monitoring for residential, commercial, and industrial sites as well as in support of municipal projects related to water supply, irrigation, sanitation, pipelines, transmission lines, roadway widening, and wind and solar power development. Survey  special-status wildlife species pre-surveys  and construction monitoring
-
-–  Construction Biomonitoring
-
-–  Special Status Species Surveys
-
-–  Long-term Ecological Monitoring
 
 ## Possible stakeholders
 
 * Federal Government.
 * Estate Governments.
 * Local Governments. 
-> In Florida, maybe elsewhere too, the estate funds local governments to carry on biomonitoring and environmental impact studies.
+> ### *
+In Florida, maybe elsewhere too, the estate funds local governments to carry on biomonitoring and environmental impact studies.
 * Hospitals.
 * Developers.
 * Manufacturers.
