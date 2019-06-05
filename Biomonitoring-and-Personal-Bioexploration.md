@@ -146,9 +146,14 @@ We will assume we are processing 96 samples each time, using 96 well plates (we 
 
 ## Main equipment
 
-### Automation
+### Lab Automation
+*[Opentrons OT-2](https://opentrons.com/ot-2) Aprox $5000.
 ![alt text](https://github.com/fonamental/notebook/blob/master/img/opentronsot2.jpg "Opentrons OT 2")
-### Sequencing
+### DNA Amplification
+*[Bio-Rad C1000](http://www.bio-rad.com/en-us/product/c1000-touch-thermal-cycler)
+![alt text](https://github.com/fonamental/notebook/blob/master/img/bioradc1000.jpg "Bio-Rad C1000")
+### DNA Sequencing
+*[Illumin MISeq])https://www.illumina.com/systems/sequencing-platforms/miseq.html) Aprox 
 ![alt text](https://github.com/fonamental/notebook/blob/master/img/illuminamiseq.png "Illumina MiSeq")
 ### Computing
 * Local server
