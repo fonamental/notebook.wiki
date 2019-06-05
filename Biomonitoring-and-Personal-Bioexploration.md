@@ -25,13 +25,18 @@
 ![alt text](https://github.com/fonamental/notebook/blob/master/img/cordier01.png "Metabarcoding and Machine Learnig 01")
 ![alt text](https://github.com/fonamental/notebook/blob/master/img/cordier02.png "Metabarcoding and Machine Learnig 02")
 
+# Business model
+
+## Phase 1: Molecular biomonitoring
 
 The idea would be to offer two kinds of products in the first phase:
 
-1. Institutional biomonitoring, like diatom index, tracking toxic species like cyanobacteria (green-blue algal blooms) or _Karenia brevis_ (red tides), tracking invasive species, tracking pathogens, or blind exploratory biomonitoring. This second option can be also offered at a personal or SME level.
-2. Personal biomonitoring and bioexploration kits to analyze/explore different environments from your gut to your pool, your food or your backyard.
+1. Professional biomonitoring. Diatom index, tracking toxic species like cyanobacteria (green-blue algal blooms) or _Karenia brevis_ (red tides), species surveys, tracking invasive species, tracking pathogens, or blind exploratory biomonitoring, etc. The target clients are private companies or public bodies.
+2. Personal biomonitoring and bioexploration kits to analyze/explore different environments from your gut to your pool, your food or your backyard. The target clients are individuals but also educational institutions and SMEs.
 
-The second phase would lead to the ultimate aim of the venture, accumulate data that will allow us to inform about the correlation of certain organisms with certain conditions providing useful information for companies and governments. The service can be offered as a PaaS or as SaaS.
+## Phase 2 Data exploitation
+
+During the first phase, if successful,  we will accumulate a significant amount of data regarding species distribution (microbial, animal and vegetal) in different environments link a series of parameters that will provide useful information for policy making or business decision making without the need of an in-field survey. Also, particularly at the microbial level, the analysis of the combined dataset will allow the identification of correlations that can lead to provide solutions for different kind of businesses like the food industry, health care, microelectronics, pharma, cosmetics as well as institutional biomonitoring. This service can be offered as a PaaS or as SaaS, can be the seed for new business models or joint venture with other companies.
 
 ## Possible uses
 ### Microbial monitoring. 
