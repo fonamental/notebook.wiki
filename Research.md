@@ -1,7 +1,7 @@
 ## Corals
-* [Coral Microbiome](https://github.com/fonamental/Notebook/wiki/Coral-Microbiome),Research,
-* [Copepods a disease vectors in coastal environments](https://github.com/fonamental/Notebook/wiki/Copepods),Research
-* [Coral Reef Vibrios](https://github.com/fonamental/Notebook/wiki/Coral-Reef-Vibrios),"Collaboration,Research"
+* [Coral Microbiome](https://github.com/fonamental/Notebook/wiki/Coral-Microbiome)
+* [Copepods a disease vectors in coastal environments](https://github.com/fonamental/Notebook/wiki/Copepods)
+* [Coral Reef Vibrios](https://github.com/fonamental/Notebook/wiki/Coral-Reef-Vibrios)
 * [Mediterranean Corals](https://github.com/fonamental/Notebook/wiki/Mediterranean-Corals)
 ## Microbiome
 * [Fish Microbiome and Calcium Carbonate release](https://github.com/fonamental/Notebook/wiki/Fish-Microbiome-and-Calcium-Carbonate),Research
