@@ -13,13 +13,16 @@
 
 ## Phylantropies
 * [Schmidt Ocean](https://schmidtocean.org/apply/)
-* [Human Frontiers Science Program Young Investigators Research Grants](https://www.hfsp.org/funding/hfsp-funding/research-grants) Letter of Intent Around the end of March 2020
+
 * [Moore Foundation - Symbiosis in Aquatic Systems Initiative](https://www.moore.org/initiative-strategy-detail?initiativeId=symbiosis-in-aquatic-systems-initiative)
-* [Simons Early Career Investigator in Marine Microbial Ecology and Evolution Awards](https://www.simonsfoundation.org/grant/simons-early-career-investigator-in-marine-microbial-ecology-and-evolution-awards/) Letter of Intent Around November of 2020
+
+
+
+## Young Investigators / Early Career
+
+* [Beckman Young Investigators Program Information](http://www.beckman-foundation.org/programs/beckman-young-investigators-program-information) **2020 Application Deadline: August 9, 2019 at 5 PM Pacific** Need to be US permanent resident
+* [Human Frontiers Science Program Young Investigators Research Grants](https://www.hfsp.org/funding/hfsp-funding/research-grants) Letter of Intent Around the end of March 2020
 * [National Geographic Early Career Exploration Grant](https://www.nationalgeographic.org/funding-opportunities/grants/what-we-fund/) October 9
+* [Simons Early Career Investigator in Marine Microbial Ecology and Evolution Awards](https://www.simonsfoundation.org/grant/simons-early-career-investigator-in-marine-microbial-ecology-and-evolution-awards/) Letter of Intent Around November of 2020
 
-
-## Young INvestigators / Early Career
-
-*[Beckman Young Investigators Program Information](http://www.beckman-foundation.org/programs/beckman-young-investigators-program-information) **2020 Application Deadline: August 9, 2019 at 5 PM Pacific** 
 
