@@ -12,9 +12,3 @@
 * [Malassezia](https://github.com/fonamental/Notebook/wiki/Malassezia),"Paper,Research"
 * [Developayella](https://github.com/delCampoLab/Notebook/wiki/Developayella),"Paper,Research"
 * [Projects with Nikki](https://github.com/fonamental/Notebook/wiki/Projects-with-Nikki)
-
-##Protocols
-*Simplify extraction protocols to the max.
-*Minimize to the max the expense in reagents.
-*Optimize protocols.
-*Bet on open sourced software, hardware and everything in gneral.
