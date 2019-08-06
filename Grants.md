@@ -1,11 +1,11 @@
-#RSMAS internal process
+# RSMAS internal process
 My contact at the Sponsored Programs Office is Cristian Almonte cea138@miami.edu. There are three steps to start an application:
 
 1. Send the grant announcement
 1. Send the budget proposal
 1. PCRF completed by the sponsored Programs Office.
 
-#Funding Agencies
+# Funding Agencies
 ## US Agencies
  * [NSF](https://github.com/fonamental/Notebook/wiki/NSF). Search for the awards that have been given in the past in order to detemrine wich program should I apply for.
 * [DOE Joint Genome Institue CSP Annual Call](https://jgi.doe.gov/user-programs/program-info/csp-overview/csp-annual-call/) Annual / Opens in February, LOI April, Full Proposals June
