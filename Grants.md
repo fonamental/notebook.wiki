@@ -1,5 +1,5 @@
 ## US Agencies
- * [NSF](https://github.com/fonamental/Notebook/wiki/NSF)
+ * [NSF](https://github.com/fonamental/Notebook/wiki/NSF). Search for the awards that have been given in the past in order to detemrine wich program should I apply for.
 * [DOE Joint Genome Institue CSP Annual Call](https://jgi.doe.gov/user-programs/program-info/csp-overview/csp-annual-call/) Annual / Opens in February, LOI April, Full Proposals June
 * [DOE Joint Genome Institue CSP New Investigator](https://jgi.doe.gov/user-programs/program-info/csp-overview/csp-new-investigator/) Twice yearly, proposals due Sep 4 2019
 * [EPA Research Grants](https://www.epa.gov/research-grants)
