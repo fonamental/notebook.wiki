@@ -1,26 +1,18 @@
 # EukRef Pipeline Improvements
 
-Roscoff 2018Substitute
+## Roscoff 2018
 
-usearch
+Substitute usearch for vsearch if possible
 
-for
+Change the 97 hardcoded clustering option for a 100% clustering. 
 
-vsearch
+Step 2: Reference al the time to PR2, maybe get rid of the Genbank option.
 
-if possibleChange
+Step 6 A and B: Merge. Find the way to automatically get the .gb files using Entrez utilities maybe?
 
-the the 97
+Step 9: [eukref_treeparse.py](http://eukref_treeparse.py/) and [eukref_filterfasta.py](http://eukref_filterfasta.py/) should be the same script
 
-% hardcoded clustering option for a 100% clustering.Step 2: Reference al the time to PR2, maybe get rid of the Genbank option.Step 6 A and B: Merge. Find the way to automatically get the .gb files using Entrez utilities maybe?Step 9:
-
-[eukref_treeparse.py](http://eukref_treeparse.py/)
-
-and
-
-[eukref_filterfasta.py](http://eukref_filterfasta.py/)
-
-should be the same scriptInput: -t RAxML_bestTree.clade_annotated.tre-m metadata.txt ??? (do we really need it?)-i current_DB.clustered.fastaOutput:current_DB.cleaned.fastaExplain better the annotations partTransfer the header from metadata_ref to the expanded one----Add BOLD to the list of
+Input: -t RAxML_bestTree.clade_annotated.tre-m metadata.txt ??? (do we really need it?)-i current_DB.clustered.fastaOutput:current_DB.cleaned.fastaExplain better the annotations partTransfer the header from metadata_ref to the expanded one----Add BOLD to the list of
 
 databses
 
