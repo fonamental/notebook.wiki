@@ -1,12 +1,3 @@
-# Eukaryotic Reference Barcode Database
-
-Last Edited: Dec 05, 2018 8:46 AM
-Tags: Community,Research
-
-# EukRef - PR2 integrations
-
-- Full integration of EukRef into PR2.- Drafting a PR2 project on future including different markers, adding more metadata, etc.- The end of March having a first draft on the project.- Prepare a Google Doc document to share.- Creation of a slack channel fro PR2.
-
 # EukRef Pipeline Improvements
 
 Roscoff 2018Substitute
