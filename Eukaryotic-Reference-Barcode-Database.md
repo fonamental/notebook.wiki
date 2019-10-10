@@ -12,27 +12,37 @@ Step 6 A and B: Merge. Find the way to automatically get the .gb files using Ent
 
 Step 9: [eukref_treeparse.py](http://eukref_treeparse.py/) and [eukref_filterfasta.py](http://eukref_filterfasta.py/) should be the same script
 
-Input: -t RAxML_bestTree.clade_annotated.tre-m metadata.txt ??? (do we really need it?)-i current_DB.clustered.fastaOutput:current_DB.cleaned.fastaExplain better the annotations partTransfer the header from metadata_ref to the expanded one----Add BOLD to the list of
+Input: -t RAxML_bestTree.clade_annotated.tre-m metadata.txt ??? (do we really need it?)-i current_DB.clustered.fasta
 
-databses
+Output:current_DB.cleaned.fasta
 
-Add Foram BArcodingBarcelona 2016Flag those sequences automatically imported by PUMPeR and Sativa from those manually annotated.Rhizaria - David Bass (Ask fro presentation)Amoebozoans - Matt Brown- Dan Lahr is interested in Working on Tubulinea Matt is working on
+Explain better the annotations part
 
-Cantosea
+Transfer the header from metadata_ref to the expanded one
 
-? a group described by Cavalier-Smith.Dinos - Albert: Gymnodiniales- Lu: Tamarense group.- Metazoans - Konstantina.
+----Add BOLD to the list of
+
+databases
+
+Add Foram BArcoding
+
+## Barcelona 2016
+
+Flag those sequences automatically imported by PUMPeR and Sativa from those manually annotated.
+
+Rhizaria - David Bass (Ask for presentation)
+Amoebozoans - Matt Brown- Dan Lahr is interested in Working on Tubulinea Matt is working on Cantosea
+
+? a group described by Cavalier-Smith.
+Dinos - Albert: Gymnodiniales- Lu: Tamarense group.
+
+- Metazoans - Konstantina.
 
 Platyelmitha
 
 , find external
 
-advise
-
-to curate the taxonomy.Phaeophytes (macroalgae) +
-
-Xantophytes
-
-+ other
+advise to curate the taxonomy.Phaeophytes (macroalgae) + Xantophytes + other
 
 ochrophyta
 
