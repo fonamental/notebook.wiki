@@ -4,13 +4,11 @@
 * [Coral Reef Vibrios](https://github.com/fonamental/Notebook/wiki/Coral-Reef-Vibrios)
 * [Mediterranean Corals](https://github.com/fonamental/Notebook/wiki/Mediterranean-Corals)
 ## Microbiome
-* [Fish Microbiome and Calcium Carbonate release](https://github.com/fonamental/Notebook/wiki/Fish-Microbiome-and-Calcium-Carbonate),Research
-* [Aplysia](https://github.com/fonamental/Notebook/wiki/Aplysia),Research
 ## Origin of the Immune System
 * [Predation and the rise of the Immune System](https://github.com/fonamental/Notebook/wiki/Predation-and-the-rise-of-the-Immune-System)
 ## Protists
-* [Malassezia](https://github.com/fonamental/Notebook/wiki/Malassezia),"Paper,Research"
-* [Developayella](https://github.com/delCampoLab/Notebook/wiki/Developayella),"Paper,Research"
+* [Malassezia](https://github.com/fonamental/Notebook/wiki/Malassezia)
+* [Developayella](https://github.com/delCampoLab/Notebook/wiki/Developayella)
 * [Projects with Nikki](https://github.com/fonamental/Notebook/wiki/Projects-with-Nikki)
 * Little Salt Spring Micorbial Communities Contact Denis T.
 * Karenia brevis
