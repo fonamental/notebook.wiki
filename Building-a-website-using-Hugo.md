@@ -20,9 +20,9 @@ hugo version
 
 ### Add the [Academic](https://sourcethemes.com/academic/) theme
 
-Fork the [Academic kickstart repository](https://github.com/sourcethemes/academic-kickstart) to create a new website.
+[Fork](https://github.com/sourcethemes/academic-kickstart#fork-destination-box) the [Academic kickstart repository](https://github.com/sourcethemes/academic-kickstart) to create a new website.
 
-Clone your fork to your computer with Git.
+Clone (download it to your computer) your fork to your computer with Git.
 ```
 git clone https://github.com/delCampoLab/academic-kickstart.git delcampolab
 ```
@@ -40,24 +40,53 @@ hugo server -D
 ```
 Navigate to your new site at [http://localhost:1313/](http://localhost:1313/)
 
+ctrl + c to stop the server
 
---- STOP ----
+### Deploying your site in GitHub
 
-# Not sure whats what we have here below
+To create the delcampolab.github.io repository, click the “+” icon in the top right corner and then choose “New Repository”.
 
-rm
-cd delcampolab
-git submodule update --init --recursive
+In your config.toml file, set baseurl = "https://delcampolab.github.io/", where delcampolab is your Github username. Stop Hugo if it’s running and delete the public directory if it exists (by typing rm -r public/).
 
-git submodule add -f -b master https://github.com/delcampolab/delcampolab.github.io.git public
+Add your .github.io repository into a submodule in a folder named public
+```
+git submodule add -f -b master https://github.com/delCampoLab/delcampolab.github.io.git public
+```
 
+Add everything to your local git repository and push it up to your remote repository on GitHub:
+```
 git add .
+```
+```
 git commit -m "Initial commit"
+```
+```
 git push -u origin master
+```
 
+Whilst running the above commands you may be prompted for your Github username and password.
+
+Next, regenerate your website’s HTML code by running Hugo and uploading the public submodule to GitHub:
+
+```
 hugo
+```
+```
 cd public
+```
+```
 git add .
+```
+```
 git commit -m "Build website"
+```
+```
 git push origin master
+```
+```
 cd ..
+```
+
+Once Git has finished uploading your site to Github, you can open your new https://<USERNAME>.github.io website in your browser, substituting with your Github username.
+
+
