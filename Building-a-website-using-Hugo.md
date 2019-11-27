@@ -20,9 +20,9 @@ hugo version
 
 ### Add the [Academic](https://sourcethemes.com/academic/) theme
 
-Fork the Academic Kickstart repository to create a new website
+Fork the [Academic kickstart repository](https://github.com/sourcethemes/academic-kickstart) to create a new website.
 
-Clone your fork to your computer with Git
+Clone your fork to your computer with Git.
 ```
 git clone https://github.com/delCampoLab/academic-kickstart.git delcampolab
 ```
