@@ -18,10 +18,7 @@ Verify your install
 hugo version
 ```
 
-### Create a new site
-
-
-### Add a theme
+### Add the [Academic](https://sourcethemes.com/academic/) theme
 
 Fork the Academic Kickstart repository to create a new website
 
