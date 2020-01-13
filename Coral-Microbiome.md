@@ -1,7 +1,3 @@
-- Coral Microbiome Project Euk. Send a project to the Moore Foundation in September, talk to Patrick and Ramon and check for a place to test the primers for V4 (Rebecca Vega Thurber).
-- Effect of _Karenia brevis_ on corals
-- Coral health index using euks (similar to what is done with diatoms for rivers).
-- Study corals under different health status.
 - Who feeds on _Vibrio coralliilyticus_ in corals
 - Design Apicomplexan specific primers
 - Design antimetazoan probes for animal tissues.
@@ -10,7 +6,6 @@
 - Evolution of coral (or other animals) microbiomes.
 - Size fractioning of the Human Microbiome (or other animals).
 - 18S/16S miTags from humans, drosophila and mice, and other model organisms.
-- Coral bacterial disease. Have a look at the role of Vibrio and other bacteria are doing in those diseases that destroy the coral tissue.
 - Learn more about coral viruses, particularly eukaryotic viruses and more in particular Symbiodinium and apicomplexan viruses. Can viruses confer resistance against temperature increase to the zooxanthellae and this way avoid bleaching?
 - See if what Asaf Vardi does can be done in Symbodinium.
 - Find somebody working in cryptosporidium in order to work with in order to isolate Gemocystis (maybe Tasos?)
