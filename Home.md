@@ -1,7 +1,3 @@
-Organize everything in your life in one place.
-
-
-
 ## Projects
 
 [Research](https://github.com/fonamental/Notebook/wiki/Research)
@@ -13,8 +9,6 @@ Organize everything in your life in one place.
 [Grants](https://github.com/fonamental/Notebook/wiki/Grants)
 
 ## Notes
-
-[Orphan Notes](https://github.com/fonamental/Notebook/wiki/Orphan-Notes)
 
 [Meeting Notes](https://github.com/fonamental/Notebook/wiki/Meeting-Notes)
 
