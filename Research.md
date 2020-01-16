@@ -2,4 +2,3 @@
 * [Predation and the rise of the Immune System](https://github.com/fonamental/Notebook/wiki/Predation-and-the-rise-of-the-Immune-System)
 ## Protists
 * [Malassezia](https://github.com/fonamental/Notebook/wiki/Malassezia)
-* [Projects with Nikki](https://github.com/fonamental/Notebook/wiki/Projects-with-Nikki)
