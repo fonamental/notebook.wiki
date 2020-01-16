@@ -1,8 +1,11 @@
 ## Projects
 
-[Research](https://github.com/fonamental/Notebook/wiki/Research)
+
 
 [Initiatives](https://github.com/fonamental/Notebook/wiki/Initiatives)
+
+* [Predation and the rise of the Immune System](https://github.com/fonamental/Notebook/wiki/Predation-and-the-rise-of-the-Immune-System)
+* [Malassezia](https://github.com/fonamental/Notebook/wiki/Malassezia)
 
 ## Grants
 
