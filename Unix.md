@@ -57,3 +57,12 @@ you can redirect the output (stdout) and stderr to a file
 text editors:
    
     text wrangler is a good app to start with.
+
+
+ recursively delete all files of a specific extension in the current directory
+
+find . -name 'RAxML_randomTree.*.RUN.*' -delete
+
+# to check the files first
+
+find . -name 'RAxML_randomTree.*.RUN.*' -print
