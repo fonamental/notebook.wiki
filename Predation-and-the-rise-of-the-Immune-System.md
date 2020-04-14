@@ -1,9 +1,4 @@
-# Predation and the rise of the Immune System
-
-Last Edited: Dec 05, 2018 11:17 AM
-Tags: Research
-
-: --->NF-kappaB gene present in Capsa and Choano related to Immuno. ---> Toll-like receptors
+--->NF-kappaB gene present in Capsa and Choano related to Immuno. ---> Toll-like receptors
 
 Cultiu d’un bacterivor i una font de menjar, per exemple synechochocus. El bacterivor hauria de ser un de ben conegut un flagelat o fins i tot una ameba. ---> Cultivar un macrofag amb una font dlaliment, per exemple syncechcous. ---> Que fariem? Dos coses, veure la transcripcio diferencia entre presencia i absencia de presa, quins gens s’expressen mes i quins menys. ---> Dos fer una analisi de les proteines del medi i descriure quines proteinex esta secretant a l’exterior l’eucariota. ---> Valdria la pena que el medi fos el mes net possible, PBS en el cas dels macrofags i si no pots ser en el cas del bacterivos tb podriem fer servir f2.
 
@@ -20,3 +15,10 @@ Quin seria l'equivalent de la pressio del sistema immune al'ambient, d'on surt l
 Fer un pool de gens putatius involucrats en la resposta immune i identificar quins trobem en tots ells. Immune System (cafeteria gen
 
 Look for lectins (Immune context)
+
+- Limphocites are the responsible for adaptive immune response.
+- Ball receptors can be secreted as antibodies
+- Rcombination Activation Genes (RAG) evolved from transposons. (Could it be a virus?)
+- Activation Incduced Cytidine Deaminase (AID) —-> B cells. Responsibles for the generation of the different Igs.
+- Fagocitosis genes
+- Vacuolar HTPase
