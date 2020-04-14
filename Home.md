@@ -16,5 +16,5 @@
 ## Notes
 
 [Meeting Notes](https://github.com/fonamental/Notebook/wiki/Meeting-Notes)
-
+[Building a website using Hugo](https://github.com/fonamental/notebook/wiki/Building-a-website-using-Hugo)
 [Talk Notes](https://github.com/fonamental/Notebook/wiki/Talk-Notes)
