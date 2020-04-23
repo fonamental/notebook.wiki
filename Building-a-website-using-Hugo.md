@@ -89,4 +89,16 @@ cd ..
 
 Once Git has finished uploading your site to Github, you can open your new https://<USERNAME>.github.io website in your browser, substituting with your Github username.
 
+### IMport your publications using  [Admin Tool for Academic](https://github.com/sourcethemes/academic-admin)
 
+Usage
+
+Use the cd command to navigate to your website folder in the terminal:
+
+cd <MY_WEBSITE_FOLDER>
+Help:
+
+academic
+Import publications:
+
+academic import --bibtex my_publications.bib
