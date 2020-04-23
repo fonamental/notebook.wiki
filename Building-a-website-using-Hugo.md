@@ -23,24 +23,30 @@ hugo version
 [Fork](https://github.com/sourcethemes/academic-kickstart#fork-destination-box) the [Academic kickstart repository](https://github.com/sourcethemes/academic-kickstart) to create a new website.
 
 Clone (download it to your computer) your fork to your computer with Git.
+
 ```
 git clone https://github.com/delCampoLab/academic-kickstart.git delcampolab
 ```
+
 ### Initialize the theme
+
 ```
 cd delcampolab
 ```
+
 ```
 git submodule update --init --recursive
 ```
 
 ### Start Hugo Server
+
 ```
 hugo server -D
 ```
+
 Navigate to your new site at [http://localhost:1313/](http://localhost:1313/)
 
-ctrl + c to stop the server
+> ctrl + c to stop the server
 
 ### Deploying your site in GitHub
 
@@ -49,17 +55,21 @@ To create the delcampolab.github.io repository, click the “+” icon in the to
 In your config.toml file, set baseurl = "https://delcampolab.github.io/", where delcampolab is your Github username. Stop Hugo if it’s running and delete the public directory if it exists (by typing rm -r public/).
 
 Add your .github.io repository into a submodule in a folder named public
+
 ```
 git submodule add -f -b master https://github.com/delCampoLab/delcampolab.github.io.git public
 ```
 
 Add everything to your local git repository and push it up to your remote repository on GitHub:
+
 ```
 git add .
 ```
+
 ```
 git commit -m "Initial commit"
 ```
+
 ```
 git push -u origin master
 ```
@@ -71,34 +81,64 @@ Next, regenerate your website’s HTML code by running Hugo and uploading the pu
 ```
 hugo
 ```
+
 ```
 cd public
 ```
+
 ```
 git add .
 ```
+
 ```
 git commit -m "Build website"
 ```
+
 ```
 git push origin master
 ```
+
 ```
 cd ..
 ```
 
 Once Git has finished uploading your site to Github, you can open your new https://<USERNAME>.github.io website in your browser, substituting with your Github username.
 
-### IMport your publications using  [Admin Tool for Academic](https://github.com/sourcethemes/academic-admin)
+### Using a custom domain
+
+Find the configuration guidelines [here](https://help.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site)
+
+After making all these changes you will need yo pull the repositories changes in public in your local folder
+
+```
+cd public
+```
+
+```
+git pull
+```
+
+> To exit and save a file in [vim](https://www.vim.org) you need to type ":x" after modifying the file 
+
+```
+cd ..
+```
+
+
+### Import your publications using  [Admin Tool for Academic](https://github.com/sourcethemes/academic-admin)
 
 Usage
 
 Use the cd command to navigate to your website folder in the terminal:
 
-cd <MY_WEBSITE_FOLDER>
+```
+cd delcampolab
+```
+
 Help:
 
-academic
-Import publications:
-
+```
 academic import --bibtex my_publications.bib
+```
+
+> Your publication in BibTex format can be downloaded from Google Scholar.
