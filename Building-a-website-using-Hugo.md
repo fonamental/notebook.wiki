@@ -127,16 +127,11 @@ cd ..
 
 ### Import your publications using  [Admin Tool for Academic](https://github.com/sourcethemes/academic-admin)
 
-Usage
-
 Use the cd command to navigate to your website folder in the terminal:
 
 ```
 cd delcampolab
 ```
-
-Help:
-
 ```
 academic import --bibtex my_publications.bib
 ```
