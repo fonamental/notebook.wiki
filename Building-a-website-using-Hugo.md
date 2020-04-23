@@ -127,6 +127,12 @@ cd ..
 
 ### Import your publications using  [Admin Tool for Academic](https://github.com/sourcethemes/academic-admin)
 
+Open your Terminal or Command Prompt app and install Academic’s admin tool:
+
+```
+pip3 install -U academic
+```
+
 Use the cd command to navigate to your website folder in the terminal:
 
 ```
