@@ -51,3 +51,4 @@ My contact at the Sponsored Programs Office is Cristian Almonte cea138@miami.edu
 * [Meeting Notes](https://github.com/fonamental/Notebook/wiki/Meeting-Notes)
 * [Building a website using Hugo](https://github.com/fonamental/notebook/wiki/Building-a-website-using-Hugo)
 * [Talk Notes](https://github.com/fonamental/Notebook/wiki/Talk-Notes)
+* [SCTLD Workshop 2020](https://github.com/fonamental/notebook/wiki/SCTLD-Workshop-2020)
