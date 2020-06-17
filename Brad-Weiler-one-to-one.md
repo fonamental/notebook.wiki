@@ -1,12 +1,21 @@
-17/06/2020 Brad Weiler / Javier del Campo
+### 17/06/2020 Brad Weiler / Javier del Campo
 
-Action Items (deadlines):
-1.   Report for testprobe (End of today)
-2.   Order Primers (As soon as you decide on the Primers)
-3.   Illumina Library Preparation/Sequencing Information (End of tomorrow)
-4.   SCTLD
-    a.   Inquire for coral samples (tomorrow)
-    b.   Inquire for protocol optimization (tomorrow)
-    c.    Plan to optimize DNA extraction for coral samples (next week)
-    d.   Acquire corals to extract DNA (next week)
-    e.   Coral extractions on test corals (week of june 29th)
+1. rRNAO Prokaryotic Primers Design and testing
+   * Testprobe Report (DL 17/06/2020)
+   * Order Primers (DL As soon as a decision is made)
+2. Medina Lab SCTLD samples and Multidisease Samples.
+   * Illumina Library Preparation/Sequencing Information (DL 18/06/2020)
+3. del Campo Lab SCTLD Samples
+    * Inquire for coral samples (DL 18/06/2020)
+    * Inquire for protocol optimization (DL 18/06/2020)
+    * Plan to optimize DNA extraction for coral samples (DL 22-26/06/2020)
+    * Acquire corals to extract DNA (DL 22-26/06/2020)
+    * Coral extractions on test corals (DL 29-30/06/2020)
+4. Coral metabarcoding metanalysis
+    * Define needs (Follow-up)
+5. Thesis project (Follow-up)
+    * SCTLD Eukaryome
+    * Multidisease Euks only (from Medina Lab samples metabarcoding only)
+    * Multidisease Euks and Bacs (from our lab, we can also isolate)
+    * Vibrio?
+    * Copepods
