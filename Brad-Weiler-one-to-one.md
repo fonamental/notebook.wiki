@@ -4,9 +4,9 @@
    * Testprobe Report (DL 17/06/2020)
    * Order Primers (DL As soon as a decision is made)
 2. Medina Lab SCTLD samples and Multidisease Samples.
-   * Illumina Library Preparation/Sequencing Information (DL 18/06/2020)
+   * Illumina Library Preparation/Sequencing Information (DL 18/06/2020) DONE
 3. del Campo Lab SCTLD Samples
-    * Inquire for coral samples (DL 18/06/2020)
+    * Inquire for coral samples (DL 18/06/2020) DONE
     * Inquire for protocol optimization (DL 18/06/2020)
     * Plan to optimize DNA extraction for coral samples (DL 22-26/06/2020)
     * Acquire corals to extract DNA (DL 22-26/06/2020)
