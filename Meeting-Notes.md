@@ -4,3 +4,4 @@
 * [Brad Weiler one-to-one meetings](https://github.com/fonamental/notebook/wiki/Brad-Weiler-one-to-one)
 * [Anthony Bonacolta one-to-one meetings](https://github.com/fonamental/notebook/wiki/Anthony-Bonacolta-one-to-one-meetings)
 * [Elizabeth Whitson one-to-one meetings](https://github.com/fonamental/notebook/wiki/Elizabeth-Whitson-one-to-one-meetings)
+* [Sean Lowry one-to-one meetings](https://github.com/fonamental/notebook/wiki/Sean-Lowry-one-to-one-meetings)
