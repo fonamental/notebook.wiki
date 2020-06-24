@@ -1,5 +1,20 @@
 ### 24/06/2020 Brad Weiler / Javier del Campo
 
+1) Improve bacterial SSU and LSU Primers using mismatches and HitList
+-> Thursday end of day
+2) Archaea Report (SSU and LSU) for primer comparison.
+-> Thursday end of day
+3) Re-Qubit 
+-> Monday
+4) DNA extract. Optimization Experiment Design
+-> Next week
+5) Medina samples (Library prep + Seq budget comparison and interaction logistics/start date) 
+-> Next week
+6) MMT logistics
+-> TBD
+7) Dissertation direction
+-> TBD after next week
+
 1. rRNAO Prokaryotic Primers Design and Testing
    * Testprobe Report for Archaea (DL TAB)
    * Improve Bacterial Primers (DL TAB) 
