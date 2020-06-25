@@ -1,21 +1,34 @@
+#### 25/06/2020 Anthony Bonacolta / Javier del Campo
+
+1. Bleaching Single-Cell Transcriptomics
+   * Process _A. cervicornis_ using the improved methodology (DL After getting the data back from Medschool)
+2. Antimetazoan Eukaryotic rRNAO primers
+   * Waiting for humans or mouse and drosophila.
+   * Nikki will tell us something about the cells, but she is ok with sharing.
+   * Purchase of microeukaryotic cultures and media happening, also those for the comparative genomics project.
+3. MAGs
+   * New try with Toadfish.
+   * Testing new methods Phylophan et al.
+
+
 #### 18/06/2020 Anthony Bonacolta / Javier del Campo
 
 1. Bleaching Single-Cell Transcriptomics
-   * Compilation of the communications with the Oncogenomics lab (DONE)
-   * Send e-mail to Xenia people to clarify why their methods and 10X opinion do not agree.
-   * Process A. cervicornis using the improved methodology (DL TBA)
-2. Anitmetazoan Eukaryotic rRNAO primers
-   * Purchase tissue from humans or mouse, drosophila, and C. Elegans.
-   * Obtain Pocillopora or Nematostella tissue cultures from Nikki.
-   * Purchase microeukaryotic cultures and media
-   * Purschase HiFi Polymerase.
-   * Send an e-mail asking about UMI and indexing.
+   * Compilation of the communications with the Oncogenomics lab. (DONE)
+   * Send e-mail to Xenia people to clarify why their methods and 10X opinion do not agree. (DONE)
+   * Process _A. cervicornis_ using the improved methodology (DL After getting the data back from Medschool)
+2. Antimetazoan Eukaryotic rRNAO primers
+   * Purchase tissue from humans or mouse, Drosophila, and C. Elegans (DONE).
+   * Obtain Pocillopora or Nematostella tissue cultures from Nikki. (DONE)
+   * Purchase of microeukaryotic cultures and media.
+   * Purchase HiFi Polymerase.
+   * Send an e-mail asking about UMI and indexing. (DONE)
 3. Comparative genomics of Suessiales
    * Send me the table of organisms to purchase. (DONE)
-   * Purchase or obtain the cultures that can't be purchased.
+   * Purchase or obtain the cultures that can't be purchased. (DONE)
 4. Coral Microeukarytes Viruses
-   * Populate the Phylotaxonomy: Viruses folder in Mendeley
-   * Explore methods that can be used for viral sequences identification ad extraction from genomes and metagenomes.
+   * Populate the Phylotaxonomy: Viruses folder in Mendeley. (DONE)
+   * Explore methods that can be used for viral sequences identification ad extraction from genomes and metagenomes. (DONE)
 5. Origin of the Immune System
    * List of Immune genes.
-   * Populate folder in Mendeley
+   * Populate folder in Mendeley. (DONE)
