@@ -1,10 +1,24 @@
-#### 19/06/2020 Elizabeth Whitson / Javier del Cammpo
+#### 26/06/2020 Elizabeth Whitson / Javier del Campo
 
 1. Gastropoda Microbiome Meta-analysis
-   * Add sraDB to the github page. (DL 26/06/2020)
-   * Add other tools that could be use to obtain data from SRA. (DL 26/06/2020) 
-   * Discard the microbiome pipeline and keep SRA Tools. (DL 26/06/2020)
-   * Update SRA Gastopoda Microbiome List. (DL 26/06/2020)
+   * Run SPIDERSEQR/SRAdb demo and add your notes to the GitHub page. (DL 03/07/2020)
+   * Revise SRA Gastropoda Microbiome List. (Javier DL 03/07/2020)
+
+2. Thesis proposal by August. (Soft Deadline)
+
+3. Processing samples TBD how.
+
+4. TAing in fall.
+
+5. Committee meeting Presentation next Monday
+
+#### 19/06/2020 Elizabeth Whitson / Javier del Campo
+
+1. Gastropoda Microbiome Meta-analysis
+   * Add SRAdb to the GitHub page. (DL 26/06/2020) DONE
+   * Add other tools that could be used to obtain data from SRA. (DL 26/06/2020)  DONE
+   * Discard the microbiome pipeline and keep SRA Tools. (DL 26/06/2020) DONE
+   * Update SRA Gastropoda Microbiome List. (DL 26/06/2020)
 
 2. Aplysia Microbiome
    * On-hold
