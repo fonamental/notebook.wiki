@@ -1,10 +1,27 @@
-### Sean 
+### Sean Lowry 01/07/2020
+1. Project proposal (DL 01/07/2020
+
+2. Microeukaryotes Database 
+* Look at 800 species (Javi)
+
+3. Fungal and Animal selected genomes and Asgardarchaea. (DL After looking at DB)
+
+4. Coral Metagenomes Database. (No DL)
+
+  * Searching coral metagenomes at SRA (DL before meeting next).
+
+5. Corals Genomes Database. (No DL)
+  *  Searching coral genome at SRA (DL before meeting next).
+6. Tools
+  *  Explore rRNAo (in two weeks).
+
+### Sean Lowry 24/06/2020
 
 1. Project proposal (DL Friday next week)
 
 2. Microeukaryotes Database
 
-800 species (DL Friday next week)
+  * 800 species (DL Friday next week)
 
 3. Fungal and Animal selected genomes and Asgardarchaea. (No DL)
 
