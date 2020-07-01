@@ -1,30 +1,29 @@
+### 01/07/2020 Brad Weiler / Javier del Campo
+1. rRNAo Prokaryotic Primers Design and Testing
+   * Improve Bacterial Primers (DL TBD)  
+   * Improve Archaeal Primers (DL TBD)
+   * Order Primers (DL As soon as a decision is made)
+2. Medina Lab SCTLD samples and Multidisease Samples
+   * Check at the budget and make a decision (Javi) (DL TBD)
+3. del Campo Lab SCTLD Samples
+   * Precipitation experiment (DL Whenever the material arrives)
+   * Mote SCTLD samples (DL When they reply back)
+   * Look at experimental design optimization experiment (Javi) (DL TBD)
+4. Review on the Mediocremonas paper. (Waiting for the co-author's reply)
+5. Submitted grant to AAUS (DONE 30/06/2020)
+
 ### 24/06/2020 Brad Weiler / Javier del Campo
 
-1) Improve bacterial SSU and LSU Primers using mismatches and HitList
--> Thursday end of day
-2) Archaea Report (SSU and LSU) for primer comparison.
--> Thursday end of day
-3) Re-Qubit 
--> Monday
-4) DNA extract. Optimization Experiment Design
--> Next week
-5) Medina samples (Library prep + Seq budget comparison and interaction logistics/start date) 
--> Next week
-6) MMT logistics
--> TBD
-7) Dissertation direction
--> TBD after next week
-
-1. rRNAO Prokaryotic Primers Design and Testing
-   * Testprobe Report for Archaea (DL TAB)
-   * Improve Bacterial Primers (DL TAB) 
+1. rRNAo Prokaryotic Primers Design and Testing
+   * Testprobe Report for Archaea (DL 25/06/2020) DONE
+   * Improve Bacterial Primers (DL 25/06/2020) 
    * Order Primers (DL As soon as a decision is made)
 2. Medina Lab SCTLD samples and Multidisease Samples.
-   * Budget for library in-home library prep or outsource library prep (DL before next meeting)
-   * Inquiry UCM Sequencing outsourced library prep process (DL before next meeting)
+   * Budget for library in-home library prep or outsource library prep (DL before next meeting) DONE
+   * Inquiry UM Sequencing outsourced library prep process (DL before next meeting) DONE
 3. del Campo Lab SCTLD Samples
-   * ReQubit (next Monday)
-   * Design optimization experiment (DL before next week)
+   * ReQubit (29/06/2020) DONE
+   * Design optimization experiment (DL before next week) DONE
 4. Review on the Mediocremonas paper. (DL Friday).
 
 
