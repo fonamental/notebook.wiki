@@ -1,15 +1,27 @@
+#### 02/07/2020 Anthony Bonacolta / Javier del Campo
+
+1. Bleaching Single-Cell Transcriptomics
+   * Scavenging the Xenia sp. study to recover symbionts.
+2. Antimetazoan Eukaryotic rRNAo primers
+   * Still waiting for humans or mouse and drosophila.
+   * Purchase of microeukaryotic cultures and media happening, Bussiness Office is dealing with adding RCC to the system.
+3. MAGs
+   * Small Toadfish contaminants are toadfish.
+   * Big Toadfish, contact Ben Kirtman.
+4. Comparative genomics of Suessiales
+   * Genomes and transcriptomes downloaded.
+  
 #### 25/06/2020 Anthony Bonacolta / Javier del Campo
 
 1. Bleaching Single-Cell Transcriptomics
    * Process _A. cervicornis_ using the improved methodology (DL After getting the data back from Medschool)
-2. Antimetazoan Eukaryotic rRNAO primers
+2. Antimetazoan Eukaryotic rRNAo primers
    * Waiting for humans or mouse and drosophila.
    * Nikki will tell us something about the cells, but she is ok with sharing.
    * Purchase of microeukaryotic cultures and media happening, also those for the comparative genomics project.
 3. MAGs
    * New try with Toadfish.
    * Testing new methods Phylophan et al.
-
 
 #### 18/06/2020 Anthony Bonacolta / Javier del Campo
 
