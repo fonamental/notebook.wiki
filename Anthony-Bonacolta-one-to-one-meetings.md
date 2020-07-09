@@ -1,3 +1,15 @@
+#### 09/07/2020 Anthony Bonacolta / Javier del Campo
+
+1. Bleaching Single-Cell Transcriptomics
+   * Sylvester processing our samples, results soon. Hopefully within a week.
+   * Scavenging the Xenia sp. study to recover symbionts. Currently running on metaspades.
+2. Antimetazoan Eukaryotic rRNAo primers
+   * Still waiting for humans or mouse and drosophila. Next week purchase mouse cell line.
+3. MAGs
+   * Ben Kirtman looking into the MetaBat issue (Follow-up).
+4. Comparative genomics of Suessiales
+   * Create genomic DB. Inspired by EukProt and PhyloDB. Try to integrate our data.
+
 #### 02/07/2020 Anthony Bonacolta / Javier del Campo
 
 1. Bleaching Single-Cell Transcriptomics
