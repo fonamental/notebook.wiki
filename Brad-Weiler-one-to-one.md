@@ -1,3 +1,19 @@
+### 08/07/2020 Brad Weiler / Javier del Campo
+1. rRNAo Prokaryotic Primers Design and Testing
+   * Improve Bacterial Primers. (DL 08/07/2020)
+   * Improve Archaeal Primers. (Javi) (DL TBD)
+   * Order Primers. (DL As soon as a decision is made)
+2. Medina Lab SCTLD samples and Multidisease Samples
+   * Check at the budget and make a decision. (Javi) (DL TBD)
+3. Muller Lab SCTLD samples
+   * Ask Abigail Clark for an excel sheet (DL 08/07/2020)
+4. del Campo Lab SCTLD Samples
+   * Precipitation experiment. (DL Whenever the material arrives)
+   * Optimization experiment. (DL Whenever the material arrives)
+5. Review on the Mediocremonas paper. (Javi) (DL TBD)
+6. Coral metabarcoding metanalysis
+    * Kick-off (DL 13/07/2020)
+
 ### 01/07/2020 Brad Weiler / Javier del Campo
 1. rRNAo Prokaryotic Primers Design and Testing
    * Improve Bacterial Primers (DL TBD)  
