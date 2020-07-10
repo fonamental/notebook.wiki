@@ -1,3 +1,13 @@
+#### 10/07/2020 Elizabeth Whitson / Javier del Campo
+
+1. Gastropoda Microbiome Meta-analysis
+   * SRAdb demo completion. (DL 17/07/2020)
+   * Revise SRA Gastropoda Microbiome List.
+
+2. Thesis proposal by August. (Soft Deadline)
+
+3. TAing in fall. (Follow-up)
+
 #### 26/06/2020 Elizabeth Whitson / Javier del Campo
 
 1. Gastropoda Microbiome Meta-analysis
