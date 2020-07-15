@@ -1,14 +1,19 @@
+### Sean Lowry 15/07/2020
+1. Project proposal (DL 15/07/2020)
+2. Microeukaryotes Database 
+  * Look at 800 species (Javi)
+  * Integrating PhyloDB and EukProt (Sean and Anthony)
+
 ### Sean Lowry 01/07/2020
-1. Project proposal (DL 01/07/2020
+1. Project proposal (DL 01/07/2020)
 
 2. Microeukaryotes Database 
-* Look at 800 species (Javi)
+  * Look at 800 species (Javi)
 
 3. Fungal and Animal selected genomes and Asgardarchaea. (DL After looking at DB)
 
 4. Coral Metagenomes Database. (No DL)
-
-  * Searching coral metagenomes at SRA (DL before meeting next).
+* Searching coral metagenomes at SRA (DL before meeting next).
 
 5. Corals Genomes Database. (No DL)
   *  Searching coral genome at SRA (DL before meeting next).
