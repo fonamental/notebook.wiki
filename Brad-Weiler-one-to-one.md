@@ -1,7 +1,23 @@
+### 22/07/2020 Brad Weiler / Javier del Campo
+
+1. rRNAo Prokaryotic Primers Design and Testing
+   * Improve Bacterial Primers. (DL 29/07/2020)
+   * Order Archaeal Primers. (DL 22/07/2020)
+2. Medina Lab SCTLD samples and Multidisease Samples
+   * Contact Julia Steward and somebody else XXXX (Javi)
+3. Muller Lab SCTLD samples
+   * Abigail Clark shipping the material. (TBD Follow-up)
+4. del Campo Lab SCTLD Samples
+   * Precipitation experiment. (22/07/2020)
+   * Optimization experiment. (After precipitation and waiting for PK)
+5. Coral metabarcoding metanalysis
+    * Kick-off (Starts 23/07/2020)
+    * Coral Database (Ongoing)
+
 ### 15/07/2020 Brad Weiler / Javier del Campo
 
 1. rRNAo Prokaryotic Primers Design and Testing
-   * Improve Bacterial Primers. (DL 16/07/2020)
+   * Improve Bacterial Primers. (DL 16/07/2020) Not Done
    * Order Archaeal Primers. (DL 16/07/2020)
 2. Medina Lab SCTLD samples and Multidisease Samples
    * Contact Julia Steward and somebody else XXXX (Javi)
