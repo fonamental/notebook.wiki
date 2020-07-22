@@ -1,3 +1,9 @@
+### Sean Lowry 22/07/2020
+1. Project proposal (DONE)
+2. Microeukaryotes Database 
+  * Look at 800 species (Javi)
+  * Integrating PhyloDB and EukProt (Sean and Anthony)
+
 ### Sean Lowry 15/07/2020
 1. Project proposal (DL 15/07/2020)
 2. Microeukaryotes Database 
