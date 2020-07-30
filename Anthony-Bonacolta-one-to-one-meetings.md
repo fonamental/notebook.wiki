@@ -1,3 +1,21 @@
+#### 30/07/2020 Anthony Bonacolta / Javier del Campo
+
+1. Bleaching Single-Cell Transcriptomics
+   * Single Cell from Sylvester does not look good. Still doesn't look good, but good enough for prelim data. DONE.
+   * We will repeat it again using enzymes to obtain cells instead of airbrushing. Follow-up on this.
+   * Scavenging the Xenia sp. study to recover symbionts. Two bins coral and symbiont.
+2. Antimetazoan Eukaryotic rRNAo primers
+   * Mouse and Drosophila cell lines are here or coming.
+   * Ask Nikki for the Pocillopora cell line.
+   * Start after diving.
+   * Wait for Brad.
+   * Order Choano and Dicty from ATCC.
+3. MAGs
+   * MetaBat issue solved by Bonacolta.
+   * Working in job script.
+4. Comparative genomics of Suessiales
+   * Create genomic DB. Inspired by EukProt and PhyloDB. Try to integrate our data.
+
 #### 23/07/2020 Anthony Bonacolta / Javier del Campo
 
 1. Bleaching Single-Cell Transcriptomics
