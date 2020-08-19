@@ -1,3 +1,12 @@
+### Sean Lowry 19/08/2020
+1. Microeukaryotes Database 
+  * Look at 800 species (Javi)
+  * Integrating PhyloDB and EukProt (Sean and Anthony)
+2. Testing rRNAo extraction.
+  * Build a mock dataset with 10 assemblies.
+  * RNAHammer and Barnappp
+
+
 ### Sean Lowry 22/07/2020
 1. Project proposal (DONE)
 2. Microeukaryotes Database 
