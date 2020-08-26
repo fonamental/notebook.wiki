@@ -1,7 +1,15 @@
+### Sean Lowry 26/08/2020
+1. Microeukaryotes Database 
+  * Look at 800 species (Javi 29/08/2020)
+  * Integrating PhyloDB (Javi)
+2. Testing rRNAo extraction.
+  * Build a mock dataset with 10 assemblies (1 fungi, 1 plant, 1 animal) + all the symbiodinids.
+  * RNAHammer and Barnappp.
+
 ### Sean Lowry 19/08/2020
 1. Microeukaryotes Database 
   * Look at 800 species (Javi)
-  * Integrating PhyloDB and EukProt (Sean and Anthony)
+  * Integrating PhyloDB and EukProt (EukProt)
 2. Testing rRNAo extraction.
   * Build a mock dataset with 10 assemblies.
   * RNAHammer and Barnappp
