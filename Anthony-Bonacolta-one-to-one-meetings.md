@@ -1,3 +1,41 @@
+#### 28/08/2020 Anthony Bonacolta / Javier del Campo
+
+1. Bleaching Single-Cell Transcriptomics
+   * We will repeat it again using enzymes to obtain cells instead of airbrushing. (Dissociation happening 28/08/2020. 10X Happening ASAP)
+2. MAGs
+   * Scavenging the Xenia sp. study to recover symbionts. Two bins, coral, and one symbiont. Run quality check, follow-up.
+   * Creat Microeukaryotic_MAGs folder, add excel file including completeness and size.
+   * Working in job script (DONE).
+   * Find a way to annotate the MAGs. Follow-up on this.
+   * MAGs Factory.
+3. Antimetazoan Eukaryotic rRNAo primers
+   * Mouse and Drosophila cell lines are here or coming.
+   * Nematostella sorted cells form Nikki's lab. (Next week)
+   * Order Choano and Dicty from ATCC.
+   * Doublecheck on Nanopore "issues".
+4. Toadfish.
+   * Finishing the extractions next week.
+5. Comparative genomics of Suessiales
+   * Create genomic DB. Inspired by EukProt and PhyloDB. Try to integrate our data.
+
+#### 20/08/2020 Anthony Bonacolta / Javier del Campo
+
+1. Bleaching Single-Cell Transcriptomics
+   * Single Cell from Sylvester does not look good. Still doesn't look good, but good enough for prelim data. DONE.
+   * We will repeat it again using enzymes to obtain cells instead of airbrushing. Follow-up on this.
+   * Scavenging the Xenia sp. study to recover symbionts. Two bins coral and symbiont.
+2. Antimetazoan Eukaryotic rRNAo primers
+   * Mouse and Drosophila cell lines are here or coming.
+   * Ask Nikki for the Pocillopora cell line.
+   * Start after diving.
+   * Wait for Brad.
+   * Order Choano and Dicty from ATCC.
+3. MAGs
+   * MetaBat issue solved by Bonacolta.
+   * Working in job script.
+4. Comparative genomics of Suessiales
+   * Create genomic DB. Inspired by EukProt and PhyloDB. Try to integrate our data.
+
 #### 30/07/2020 Anthony Bonacolta / Javier del Campo
 
 1. Bleaching Single-Cell Transcriptomics
