@@ -1,10 +1,26 @@
+#### 03/09/2020 Anthony Bonacolta / Javier del Campo
+
+1. Bleaching Single-Cell Transcriptomics
+   * We will repeat it again using enzymes to obtain cells instead of airbrushing. (Happening 09/09/2020).
+2. MAGs
+   * Scavenging the Xenia sp. study to recover symbionts. Two bins, coral, and one symbiont. Run quality check, follow-up.
+   * Create Microeukaryotic_MAGs folder, add excel file including completeness and size. Follow-up.
+   * Find a way to annotate the MAGs. Follow-up.
+   * MAGs Factory (DONE).
+3. Antimetazoan Eukaryotic rRNAo primers
+   * Drosophila cell line coming. Mouse already here.
+   * Nematostella sorted cells form Nikki's lab. (Next week)
+   * Doublecheck on Nanopore "issues". (DONE)
+4. Toadfish.
+   * Finishing the extractions next week.(Extractions DONE by next Tuesday)
+
 #### 28/08/2020 Anthony Bonacolta / Javier del Campo
 
 1. Bleaching Single-Cell Transcriptomics
    * We will repeat it again using enzymes to obtain cells instead of airbrushing. (Dissociation happening 28/08/2020. 10X Happening ASAP)
 2. MAGs
    * Scavenging the Xenia sp. study to recover symbionts. Two bins, coral, and one symbiont. Run quality check, follow-up.
-   * Creat Microeukaryotic_MAGs folder, add excel file including completeness and size.
+   * Create Microeukaryotic_MAGs folder, add excel file including completeness and size.
    * Working in job script (DONE).
    * Find a way to annotate the MAGs. Follow-up on this.
    * MAGs Factory.
