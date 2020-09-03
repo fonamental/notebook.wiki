@@ -1,3 +1,19 @@
+### 03/09/2020 Brad Weiler / Javier del Campo
+
+1. Medina Lab SCTLD Samples and Multidisease Samples
+   * Contact Julia Steward and Sophia. (Javi)
+2. Muller Lab SCTLD samples
+   * Illumina Libray Building. Prepare a list of material (DL 10/09/2020)
+3. del Campo Lab SCTLD Samples
+   * Extraction, works only with healthy corals. (DONE)
+   * Contact Abigail Clark about the pitfalls and limitations.
+   * Send Excel file with all the extracted samples to Javi.
+4. Coral metabarcoding metanalysis
+   * Kick-off (TBD)
+   * Coral Database (TBD)
+5. rRNAo Prokaryotic Primers Testing
+   * PCR Test with Serratia, Nematostella, Protodinium, Mixed Coral Sample (DL 10/09/2020)
+
 ### 27/08/2020 Brad Weiler / Javier del Campo
 
 1. Medina Lab SCTLD Samples and Multidisease Samples
