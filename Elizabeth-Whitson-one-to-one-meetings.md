@@ -1,3 +1,12 @@
+#### 28/08/2020 Elizabeth Whitson / Javier del Campo
+
+1. Gastropoda Microbiome Meta-analysis
+   * SRAdb demo completion. Working together with Brad (TBD).
+
+2. Thesis proposal by August. Follow-up.
+
+3. Aplysia experiment DNA extraction. Ongoing.
+
 #### 24/07/2020 Elizabeth Whitson / Javier del Campo
 
 1. Gastropoda Microbiome Meta-analysis
