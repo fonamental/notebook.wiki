@@ -1,3 +1,10 @@
+### Sean Lowry 9/09/2020
+1. Microeukaryotes Database 
+  * Look at 800 species (Javi 29/08/2020)
+2. Testing rRNAo extraction.
+  * Build a mock dataset with 10 assemblies (1 fungus, 1 plant, 1 animal) + all the symbiodinids. DONE
+  * RNAHammer )still to be tested) and Barnapp (installed in Pegasus and potentially working for 18S).
+
 ### Sean Lowry 26/08/2020
 1. Microeukaryotes Database 
   * Look at 800 species (Javi 29/08/2020)
