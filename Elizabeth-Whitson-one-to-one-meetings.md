@@ -1,7 +1,8 @@
-#### 16/09/2020 Elizabeth Whitson / Javier del Campo
+#### 28/09/2020 Elizabeth Whitson / Javier del Campo
 
 1. Gastropoda Microbiome Meta-analysis
-   * SRAdb demo completion. Working together with Brad (TBD).
+   * SRAdb demo completion. Working together with Brad (Follow-up).
+   * Download studies using SRA tools and test microbiome pipeline (Follow-up).
 
 2. Thesis proposal by August. Follow-up.
 
