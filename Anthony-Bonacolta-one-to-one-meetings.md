@@ -1,3 +1,12 @@
+#### 01/10/2020 Anthony Bonacolta / Javier del Campo **October Action Items**
+
+* Download GenBank.
+* Install R on Amazon.
+* Testing primers.
+* MAGs Factory Follow-up.
+* RNA extraction from cultures.
+* Reanaluze Xenia sp. single-cell transcriptomes.
+
 #### 24/09/2020 Anthony Bonacolta / Javier del Campo
 
 1. Bleaching Single-Cell Transcriptomics
