@@ -1,3 +1,31 @@
+#### 12/11/2020 Anthony Bonacolta / Javier del Campo
+
+1. October Action Items
+   * Download GenBank. Try to remember why I wanted all of Genbank
+   * Install R on Amazon. R has finally been stalled on Pegasus.
+   * Testing primers. Follow-up
+   * MAGs Factory, Follow-up.
+   * RNA extraction from cultures. THe method works, follow-up.
+   * Reanalize Xenia sp. single-cell transcriptomes. Follow-up.
+2. Bleaching Single-Cell Transcriptomics
+   * Waiting for results (TBD).
+3. MAGs
+   * Scavenging the Xenia sp. study to recover symbionts. Two bins, coral, and one symbiont. Run quality check. Not great quality.
+   * Reanalize Xenia sp. single-cell transcriptomes. Follow-up.
+   Follow-up on the addition of nanopore.
+   * Find a way to annotate the MAGs. (Follow-up)
+   * MAGs Factory. (Follow-up).
+4. Antimetazoan Eukaryotic rRNAo primers
+   * Nematostella sorted cells from Nikki's lab. (DONE)
+5. Toadfish.
+   * Discuss how to proceed. (Follow-up)
+   * Qbit the extractions. (Follow-up)
+6. Paramuricea
+   * Progressing (Follow-up)
+7. Coral Microbiome
+8. Cultures.
+
+
 #### 01/10/2020 Anthony Bonacolta / Javier del Campo **October Action Items**
 
 * Download GenBank.
@@ -18,7 +46,7 @@
    * MAGs Factory. (Follow-up).
 3. Antimetazoan Eukaryotic rRNAo primers
    * Drosophila cell line coming. (Follow-up)
-   * Nematostella sorted cells form Nikki's lab. (DONE)
+   * Nematostella sorted cells from Nikki's lab. (DONE)
 4. Toadfish.
    * Discuss how to proceed. (DL 24/09/2020)
    * Qbit the extractions. (DL 18/09/2020)
