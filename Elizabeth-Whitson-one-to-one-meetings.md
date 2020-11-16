@@ -1,3 +1,11 @@
+#### 16/11/2020 Elizabeth Whitson / Javier del Campo
+
+1. Gastropoda Microbiome Meta-analysis (Follow-up).
+
+2. Thesis proposal by December (Follow-up).
+
+3. Aplysia experiment DNA extraction. Ongoing.
+
 #### 28/09/2020 Elizabeth Whitson / Javier del Campo
 
 1. Gastropoda Microbiome Meta-analysis
