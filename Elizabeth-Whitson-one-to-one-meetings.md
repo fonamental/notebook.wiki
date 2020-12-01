@@ -4,6 +4,16 @@
 
 2. Thesis proposal by December (Follow-up).
 
+3. Aplysia experiment DNA extraction. DONE.
+
+4. Aplysia experiment DNA submission. We are submitting to IMR.
+
+#### 23/11/2020 Elizabeth Whitson / Javier del Campo
+
+1. Gastropoda Microbiome Meta-analysis (Follow-up).
+
+2. Thesis proposal by December (Follow-up).
+
 3. Aplysia experiment DNA extraction. Ongoing.
 
 #### 16/11/2020 Elizabeth Whitson / Javier del Campo
