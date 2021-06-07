@@ -25,13 +25,13 @@ hugo version
 Clone (download it to your computer) your fork to your computer with Git.
 
 ```
-git clone https://github.com/delCampoLab/academic-kickstart.git delcampolab
+git clone https://github.com/delCampoLab/academic-kickstart.git academic-kickstart
 ```
 
 ### Initialize the theme
 
 ```
-cd delcampolab
+cd academic-kickstart
 ```
 
 ```
