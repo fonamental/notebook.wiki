@@ -1,12 +1,22 @@
+# Before travelling
+
 ## It has to be done 10 days in advance
 
-Download the 14A (Comissió de Serveis)form.
+Download the [14A form](https://github.com/fonamental/notebook/blob/master/14A.pdf).
 
 **Form details**
 * I belong to group 2.
 * Cuerpo: Investigador Distinguido
 * Puesto: Role in the project
 * The "Memoria justificativa" is only needed for exceptional circumstances (e.g. renting a car)
+
+Once filled, send it to viajes.ibe@csic.es
+
+# After travelling
+
+## It has to be done the latest 10 days after the return.
+
+Download the [14B form](https://github.com/fonamental/notebook/blob/master/14B.pdf).
 
 Once filled, send it to viajes.ibe@csic.es
 
