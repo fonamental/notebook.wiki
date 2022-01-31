@@ -14,3 +14,5 @@ Gasto menor: https://www.biologiaevolutiva.org/pedidos/
 user: csic-upf
 
 contra: iB€20
+
+The best place for Sange sequencing would be Eurofins: https://www.eurofins.es/
