@@ -1,3 +1,12 @@
+Sekai Corporate Travel, S.L.U. (antes Globalia y anteriormente Halcón Viajes) ha ganado el contrato centralizado de agencia de viajes para el CSIC. Se mantienen dos puntos fundamentales:
+ 
+•          El transporte es obligatorio.
+•          El alojamiento y alquiler de vehículos no es obligatorio.
+ 
+También destacar, que los plazos de contestación de la empresa marcados son:
+ 
+“Las peticiones tanto de información como de prestación de servicios recibidas durante la jornada de mañana se responderán antes de que termine la jornada laboral de ese día; las solicitudes recibidas durante la jornada de tarde podrán responderse durante la misma tarde y durante la mañana del día siguiente. A estos efectos, se entiende por jornada de mañana, el periodo comprendido entre las 8:00h y las 15:00h y la jornada laboral finaliza a las 19:00h.”
+
 # Before travelling
 
 ## It has to be done 10 days in advance
