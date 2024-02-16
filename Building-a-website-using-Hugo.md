@@ -143,3 +143,5 @@ academic import --bibtex my_publications.bib
 ```
 
 > Your publication in BibTex format can be downloaded from Google Scholar.
+
+## [Caching your GitHub credentials in Git](https://docs.github.com/en/get-started/getting-started-with-git/caching-your-github-credentials-in-git)
