@@ -160,3 +160,13 @@ Next time you have changed a file and want to restore it to the state it is in t
 
 git checkout -- path/to/foo
 This will restore the file foo to the state it is in the index.
+
+## [rejected master -> master (non-fast-forward)](https://stackoverflow.com/questions/11696295/rejected-master-master-non-fast-forward)
+
+```
+cd public
+```
+
+```
+git push -f origin master
+```
