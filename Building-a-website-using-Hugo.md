@@ -146,19 +146,23 @@ academic import --bibtex my_publications.bib
 
 ## [Caching your GitHub credentials in Git](https://docs.github.com/en/get-started/getting-started-with-git/caching-your-github-credentials-in-git)
 
+## Detached head
+
 Detached head means you are no longer on a branch, you have checked out a single commit in the history (in this case the commit previous to HEAD, i.e. HEAD^).
 
 If you want to keep your changes associated with the detached HEAD
-Run git branch tmp - this will save your changes in a new branch called tmp.
-Run git checkout master
-If you would like to incorporate the changes you made into master, run git merge tmp from the master branch. You should be on the master branch after running git checkout master.
+Run ```git branch tmp``` - this will save your changes in a new branch called tmp.
+Run ```git checkout master```
+If you would like to incorporate the changes you made into master, run ```git merge tmp``` from the master branch. You should be on the master branch after running ```git checkout master```.
 If you want to delete your changes associated with the detached HEAD
 You only need to checkout the branch you were on, e.g.
-
+```
 git checkout master
+```
 Next time you have changed a file and want to restore it to the state it is in the index, don't delete the file first, just do
-
+```
 git checkout -- path/to/foo
+```
 This will restore the file foo to the state it is in the index.
 
 ## [rejected master -> master (non-fast-forward)](https://stackoverflow.com/questions/11696295/rejected-master-master-non-fast-forward)
